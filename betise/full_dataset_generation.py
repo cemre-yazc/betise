@@ -1217,6 +1217,11 @@ def generate_full_series(
     state: Dict[str, Any] = {
         "seasonal_period": None,
         "seasonal_info": None,
+        "linear_trend_info": None,
+        "trend_component": None,
+        "seasonal_component": None,
+        "level_component": None,
+        "variance_difference_lags": None
     }
 
 
