@@ -1,0 +1,13 @@
+{"time":"2026-11-24T23:03:53.3536553+03:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2026-11-24T23:03:53.7934906+03:00","level":"INFO","msg":"stream: created new stream","id":"1plqqmh3"}
+{"time":"2026-11-24T23:03:53.7943383+03:00","level":"INFO","msg":"handler: started","stream_id":"1plqqmh3"}
+{"time":"2026-11-24T23:03:53.7967171+03:00","level":"INFO","msg":"stream: started","id":"1plqqmh3"}
+{"time":"2026-11-24T23:03:53.7980035+03:00","level":"INFO","msg":"writer: started","stream_id":"1plqqmh3"}
+{"time":"2026-11-24T23:03:53.7992109+03:00","level":"INFO","msg":"sender: started","stream_id":"1plqqmh3"}
+{"time":"2026-11-25T00:15:59.687956+03:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-11-25T00:16:00.1563429+03:00","level":"INFO","msg":"stream: closing","id":"1plqqmh3"}
+{"time":"2026-11-25T00:16:00.1563429+03:00","level":"INFO","msg":"handler: closed","stream_id":"1plqqmh3"}
+{"time":"2026-11-25T00:16:00.1563429+03:00","level":"ERROR","msg":"sender: sendSummary called after exit"}
+{"time":"2026-11-25T00:16:00.1600965+03:00","level":"WARN","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2026-11-25T00:16:00.1600965+03:00","level":"INFO","msg":"sender: closed","stream_id":"1plqqmh3"}
+{"time":"2026-11-25T00:16:00.1600965+03:00","level":"INFO","msg":"stream: closed","id":"1plqqmh3"}

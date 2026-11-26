@@ -1,0 +1,16 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 20,
+  "seed": 220038,
+  "base_components": [
+    "ari",
+    "egarch"
+  ],
+  "feature_components": [
+    "point_anomaly"
+  ],
+  "length_category": "short",
+  "collective_variants": [],
+  "trend_variants": [],
+  "shard_count": 1
+}

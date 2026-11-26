@@ -4126,69 +4126,60 @@ class TimeSeriesGenerator:
             )
 
         # Decide break points
-        if (
-            num_breaks == 1
-            and location in ["beginning", "middle", "end"]
-        ):
+        if num_breaks == 1 and location in ("beginning", "middle", "end"):
             if location == "beginning":
-                break_points = [
-                    np.random.randint(
-                        int(0.1 * n),
-                        int(0.3 * n)
-                    )
-                ]
-
+                bounds = (0.1, 0.3)
             elif location == "middle":
-                break_points = [
-                    np.random.randint(
-                        int(0.4 * n),
-                        int(0.6 * n)
-                    )
-                ]
+                bounds = (0.4, 0.6)
+            else:
+                bounds = (0.7, 0.9)
 
-            elif location == "end":
-                break_points = [
-                    np.random.randint(
-                        int(0.7 * n),
-                        int(0.9 * n)
-                    )
-                ]
-
+            break_points = [
+                int(np.random.randint(
+                    int(bounds[0] * n),
+                    int(bounds[1] * n)
+                ))
+            ]
         else:
-            candidates = np.arange(
-                int(0.1 * n),
-                int(0.9 * n)
-            )
-
+            lower = max(1, int(0.1 * n))
+            upper = min(n, int(0.9 * n))
+            candidates = np.arange(lower, upper)
             break_points = []
 
-            while (
-                len(break_points) < num_breaks
-                and len(candidates) > 0
-            ):
-                point = np.random.choice(candidates)
+            while len(break_points) < num_breaks and len(candidates) > 0:
+                raw_point = int(np.random.choice(candidates))
+                aligned = raw_point
 
                 if isinstance(seasonal_period, int):
-                    phase = point % seasonal_period
-                    point -= phase
+                    aligned -= aligned % seasonal_period
+                elif isinstance(seasonal_period, (list, tuple)):
+                    period = int(np.random.choice(seasonal_period))
+                    aligned -= aligned % period
 
-                elif isinstance(
-                    seasonal_period,
-                    (list, tuple)
+                # Use phase alignment only when it is safe.
+                if (
+                    lower <= aligned < upper
+                    and all(
+                        abs(aligned - previous) >= min_distance
+                        for previous in break_points
+                    )
                 ):
-                    sp = np.random.choice(seasonal_period)
-                    phase = point % sp
-                    point -= phase
+                    point = aligned
+                else:
+                    point = raw_point
 
-                if point not in break_points:
-                    break_points.append(point)
-
-                    candidates = candidates[
-                        np.abs(candidates - point)
-                        >= min_distance
-                    ]
+                break_points.append(point)
+                candidates = candidates[
+                    np.abs(candidates - point) >= min_distance
+                ]
 
             break_points = sorted(break_points)
+
+            if len(break_points) != num_breaks:
+                raise ValueError(
+                    f"Could not place {num_breaks} breaks within "
+                    "the safe range and minimum-distance constraints."
+                )
 
         if signs is None or len(signs) != len(break_points):
             raise ValueError(
@@ -4333,66 +4324,60 @@ class TimeSeriesGenerator:
             )
 
         # Decide break points
-        if (
-            num_breaks == 1
-            and location in ["beginning", "middle", "end"]
-        ):
+        if num_breaks == 1 and location in ("beginning", "middle", "end"):
             if location == "beginning":
-                break_points = [
-                    np.random.randint(
-                        int(0.1 * n),
-                        int(0.3 * n)
-                    )
-                ]
-
+                bounds = (0.1, 0.3)
             elif location == "middle":
-                break_points = [
-                    np.random.randint(
-                        int(0.4 * n),
-                        int(0.6 * n)
-                    )
-                ]
+                bounds = (0.4, 0.6)
+            else:
+                bounds = (0.7, 0.9)
 
-            elif location == "end":
-                break_points = [
-                    np.random.randint(
-                        int(0.7 * n),
-                        int(0.9 * n)
-                    )
-                ]
-
+            break_points = [
+                int(np.random.randint(
+                    int(bounds[0] * n),
+                    int(bounds[1] * n)
+                ))
+            ]
         else:
-            candidates = np.arange(
-                int(0.1 * n),
-                int(0.9 * n)
-            )
-
+            lower = max(1, int(0.1 * n))
+            upper = min(n, int(0.9 * n))
+            candidates = np.arange(lower, upper)
             break_points = []
 
-            while (
-                len(break_points) < num_breaks
-                and len(candidates) > 0
-            ):
-                point = np.random.choice(candidates)
+            while len(break_points) < num_breaks and len(candidates) > 0:
+                raw_point = int(np.random.choice(candidates))
+                aligned = raw_point
 
                 if isinstance(seasonal_period, int):
-                    phase = point % seasonal_period
-                    point -= phase
-
+                    aligned -= aligned % seasonal_period
                 elif isinstance(seasonal_period, (list, tuple)):
-                    sp = np.random.choice(seasonal_period)
-                    phase = point % sp
-                    point -= phase
+                    period = int(np.random.choice(seasonal_period))
+                    aligned -= aligned % period
 
-                if point not in break_points:
-                    break_points.append(point)
+                # Use phase alignment only when it is safe.
+                if (
+                    lower <= aligned < upper
+                    and all(
+                        abs(aligned - previous) >= min_distance
+                        for previous in break_points
+                    )
+                ):
+                    point = aligned
+                else:
+                    point = raw_point
 
-                    candidates = candidates[
-                        np.abs(candidates - point)
-                        >= min_distance
-                    ]
+                break_points.append(point)
+                candidates = candidates[
+                    np.abs(candidates - point) >= min_distance
+                ]
 
             break_points = sorted(break_points)
+
+            if len(break_points) != num_breaks:
+                raise ValueError(
+                    f"Could not place {num_breaks} breaks within "
+                    "the safe range and minimum-distance constraints."
+                )
 
         # Validate change_types input
         if (

@@ -1,0 +1,38 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 20,
+  "seed": 230034,
+  "base_components": [
+    "arch",
+    "arma"
+  ],
+  "feature_components": [
+    "mean_shift",
+    "collective_anomaly"
+  ],
+  "length_category": "medium",
+  "collective_variants": [
+    "gaussian",
+    "rectangular",
+    "decay",
+    "gaussian",
+    "triangular",
+    "ramp",
+    "gaussian",
+    "triangular",
+    "ramp",
+    "ramp",
+    "rectangular",
+    "gaussian",
+    "gaussian",
+    "rectangular",
+    "rectangular",
+    "triangular",
+    "ramp",
+    "ramp",
+    "rectangular",
+    "mixed"
+  ],
+  "trend_variants": [],
+  "shard_count": 1
+}

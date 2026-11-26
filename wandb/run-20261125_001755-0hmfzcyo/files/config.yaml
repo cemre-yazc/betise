@@ -1,0 +1,102 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            wscx5zrixcmq5tzp3x1lm5v51bknd5ru:
+                args:
+                    - --train-root
+                    - D:\1001TS-Stationary\cemre\betise\model\localization_only\datasets\train
+                    - --val-root
+                    - D:\1001TS-Stationary\cemre\betise\model\localization_only\datasets\validation
+                    - --epochs
+                    - "30"
+                    - --lr
+                    - "0.0001"
+                    - --name
+                    - localization-balanced-fullseries
+                    - --checkpoint-dir
+                    - D:\1001TS-Stationary\cemre\betise\model\localization_only\checkpoints
+                    - --wandb
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.2"
+                disk:
+                    /:
+                        total: "629145595904"
+                        used: "41914212352"
+                email: cemreyazc.cyc@gmail.com
+                executable: C:\Users\project1\.conda\envs\ts-cemre\python.exe
+                git:
+                    commit: 5af5a0efb5578249346bb7a4871cd7d5b095b295
+                    remote: https://github.com/cemre-yazc/betise.git
+                gpu: NVIDIA RTX 4000 Ada Generation
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 6144
+                      memoryTotal: "21469593600"
+                      name: NVIDIA RTX 4000 Ada Generation
+                      uuid: GPU-db185d5a-984e-b47a-e1fd-7b0dd6ed87f5
+                host: project
+                memory:
+                    total: "33981636608"
+                os: Windows-11-10.0.26300-SP0
+                program: -m model.localization_only.train_hybrid
+                python: CPython 3.12.12
+                root: D:\1001TS-Stationary\cemre\betise
+                startedAt: "2026-11-24T21:17:55.075252Z"
+                writerId: wscx5zrixcmq5tzp3x1lm5v51bknd5ru
+        m: []
+        python_version: 3.12.12
+        t:
+            "1":
+                - 1
+                - 105
+            "2":
+                - 1
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+                - 61
+            "4": 3.12.12
+            "5": 0.23.0
+            "8":
+                - 3
+            "12": 0.23.0
+            "13": windows-amd64
+checkpoint_dir:
+    value: D:\1001TS-Stationary\cemre\betise\model\localization_only\checkpoints
+detect_anomaly:
+    value: false
+epochs:
+    value: 30
+log_every:
+    value: 1000
+lr:
+    value: 0.0001
+max_nonfinite_per_epoch:
+    value: 5
+max_train:
+    value: null
+max_val:
+    value: null
+name:
+    value: localization-balanced-fullseries
+project:
+    value: betise-localization
+resume:
+    value: null
+seed:
+    value: 42
+temperature:
+    value: 0.5
+threshold:
+    value: 0.5
+train_root:
+    value: D:\1001TS-Stationary\cemre\betise\model\localization_only\datasets\train
+val_root:
+    value: D:\1001TS-Stationary\cemre\betise\model\localization_only\datasets\validation
+wandb:
+    value: true

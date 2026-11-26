@@ -1,0 +1,29 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 5,
+  "seed": 230040,
+  "base_components": [
+    "arfima"
+  ],
+  "feature_components": [
+    "linear_trend",
+    "trend_shift",
+    "collective_anomaly"
+  ],
+  "length_category": "medium",
+  "collective_variants": [
+    "rectangular",
+    "ramp",
+    "decay",
+    "ramp",
+    "decay"
+  ],
+  "trend_variants": [
+    "magnitude_change",
+    "magnitude_change",
+    "direction_change",
+    "magnitude_change",
+    "magnitude_change"
+  ],
+  "shard_count": 1
+}

@@ -1,0 +1,17 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 100,
+  "seed": 130053,
+  "base_components": [
+    "arma",
+    "garch"
+  ],
+  "feature_components": [
+    "quadratic_trend",
+    "mean_shift"
+  ],
+  "length_category": "long",
+  "collective_variants": [],
+  "trend_variants": [],
+  "shard_count": 4
+}

@@ -1,0 +1,13 @@
+  batch=1000/30000 step=1000 loss=0.02824 grad_norm=2.171e-01 skipped=0
+  batch=2000/30000 step=2000 loss=0.13107 grad_norm=7.218e-01 skipped=0
+  batch=3000/30000 step=3000 loss=0.10315 grad_norm=6.953e-01 skipped=0
+  batch=4000/30000 step=4000 loss=0.00912 grad_norm=1.268e-01 skipped=0
+  batch=5000/30000 step=5000 loss=0.20911 grad_norm=7.733e-01 skipped=0
+  batch=6000/30000 step=6000 loss=0.27977 grad_norm=1.205e+00 skipped=0
+  batch=7000/30000 step=7000 loss=0.12791 grad_norm=6.198e-01 skipped=0
+  batch=8000/30000 step=8000 loss=0.10806 grad_norm=2.823e-01 skipped=0
+  batch=9000/30000 step=9000 loss=0.11438 grad_norm=4.857e-01 skipped=0
+  batch=10000/30000 step=10000 loss=0.07477 grad_norm=1.555e-01 skipped=0
+  batch=11000/30000 step=11000 loss=0.19903 grad_norm=9.222e-01 skipped=0
+  batch=12000/30000 step=12000 loss=0.14296 grad_norm=4.794e-01 skipped=0
+  batch=13000/30000 step=13000 loss=0.00618 grad_norm=7.098e-02 skipped=0

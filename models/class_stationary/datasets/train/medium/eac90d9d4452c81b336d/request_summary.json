@@ -1,0 +1,24 @@
+{
+  "base_components": [
+    "arma"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 4,
+  "feature_components": [
+    "linear_trend",
+    "mean_shift",
+    "trend_shift"
+  ],
+  "length_range": [
+    200,
+    500
+  ],
+  "mode": "requested",
+  "requested_num_series": 11,
+  "seed": 1420060,
+  "shard_count": 1,
+  "shard_size": 11,
+  "total_recipes": 3,
+  "total_series": 11,
+  "variants_per_type": 3
+}

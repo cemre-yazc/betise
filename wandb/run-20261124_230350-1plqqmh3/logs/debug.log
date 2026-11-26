@@ -1,0 +1,111 @@
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_setup.py:_flush():80] Current SDK version is 0.23.0
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_setup.py:_flush():80] Configure stats pid to 10040
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_setup.py:_flush():80] Loading settings from C:\Users\project1\.config\wandb\settings
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_setup.py:_flush():80] Loading settings from D:\1001TS-Stationary\cemre\betise\wandb\settings
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-11-24 23:03:50,840 INFO    MainThread:10040 [wandb_init.py:setup_run_log_directory():713] Logging user logs to D:\1001TS-Stationary\cemre\betise\wandb\run-20261124_230350-1plqqmh3\logs\debug.log
+2026-11-24 23:03:50,852 INFO    MainThread:10040 [wandb_init.py:setup_run_log_directory():714] Logging internal logs to D:\1001TS-Stationary\cemre\betise\wandb\run-20261124_230350-1plqqmh3\logs\debug-internal.log
+2026-11-24 23:03:50,852 INFO    MainThread:10040 [wandb_init.py:init():840] calling init triggers
+2026-11-24 23:03:50,853 INFO    MainThread:10040 [wandb_init.py:init():845] wandb.init called with sweep_config: {}
+config: {'train_root': WindowsPath('D:/1001TS-Stationary/cemre/betise/model/multi_task_model/datasets/train'), 'val_root': WindowsPath('D:/1001TS-Stationary/cemre/betise/model/multi_task_model/datasets/validation'), 'epochs': 30, 'lr': 0.0001, 'seed': 42, 'temperature': 0.5, 'threshold': 0.5, 'max_nonfinite_per_epoch': 5, 'log_every': 1000, 'max_train': None, 'max_val': None, 'name': 'regime-pointwise-fullseries', 'checkpoint_dir': None, 'resume': None, 'wandb': True, 'project': 'betise-localization', 'detect_anomaly': False, '_wandb': {}}
+2026-11-24 23:03:50,853 INFO    MainThread:10040 [wandb_init.py:init():888] starting backend
+2026-11-24 23:03:53,240 INFO    MainThread:10040 [wandb_init.py:init():891] sending inform_init request
+2026-11-24 23:03:53,348 INFO    MainThread:10040 [wandb_init.py:init():899] backend started and connected
+2026-11-24 23:03:53,390 INFO    MainThread:10040 [wandb_init.py:init():969] updated telemetry
+2026-11-24 23:03:53,445 INFO    MainThread:10040 [wandb_init.py:init():993] communicating run to backend with 90.0 second timeout
+2026-11-24 23:03:54,264 INFO    MainThread:10040 [wandb_init.py:init():1040] starting run threads in backend
+2026-11-24 23:03:54,527 INFO    MainThread:10040 [wandb_run.py:_console_start():2504] atexit reg
+2026-11-24 23:03:54,527 INFO    MainThread:10040 [wandb_run.py:_redirect():2352] redirect: wrap_raw
+2026-11-24 23:03:54,527 INFO    MainThread:10040 [wandb_run.py:_redirect():2421] Wrapping output streams.
+2026-11-24 23:03:54,527 INFO    MainThread:10040 [wandb_run.py:_redirect():2444] Redirects installed.
+2026-11-24 23:03:54,536 INFO    MainThread:10040 [wandb_init.py:init():1080] run started, returning control to user process
+2026-11-25 00:15:58,678 INFO    MainThread:10040 [wandb_run.py:_finish():2270] finishing run cemreyazc-cyc/betise-localization/1plqqmh3
+2026-11-25 00:15:58,691 INFO    MainThread:10040 [wandb_run.py:_atexit_cleanup():2469] got exitcode: 0
+2026-11-25 00:15:58,699 INFO    MainThread:10040 [wandb_run.py:_restore():2451] restore
+2026-11-25 00:15:58,699 INFO    MainThread:10040 [wandb_run.py:_restore():2457] restore done
+2026-11-25 00:16:00,062 INFO    MainThread:10040 [wandb_run.py:_restore():2451] restore
+2026-11-25 00:16:00,062 INFO    MainThread:10040 [wandb_run.py:_restore():2457] restore done
+2026-11-25 00:16:00,062 ERROR   MainThread:10040 [wandb_run.py:_atexit_cleanup():2490] Problem finishing run
+Traceback (most recent call last):
+  File "D:\1001TS-Stationary\cemre\betise\model\multi_task_model\train_hybrid.py", line 469, in main
+    train_loss, train_feature_losses, step, skipped = train_epoch(
+                                                      ^^^^^^^^^^^^
+  File "D:\1001TS-Stationary\cemre\betise\model\multi_task_model\train_hybrid.py", line 378, in train_epoch
+    print(
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\console_capture.py", line 171, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\wandb_run.py", line 2481, in _atexit_cleanup
+    self._on_finish()
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\wandb_run.py", line 2703, in _on_finish
+    wait_with_progress(
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\mailbox\wait_with_progress.py", line 23, in wait_with_progress
+    return wait_all_with_progress(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\mailbox\wait_with_progress.py", line 77, in wait_all_with_progress
+    return asyncer.run(progress_loop_with_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_manager.py", line 136, in run
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_manager.py", line 219, in _wrap
+    return await fn()
+           ^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\mailbox\wait_with_progress.py", line 65, in progress_loop_with_timeout
+    async with asyncio_compat.cancel_on_exit(display_progress()):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_compat.py", line 257, in cancel_on_exit
+    async with open_task_group(race=True) as group:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_compat.py", line 240, in open_task_group
+    await task_group._wait_all(race=race, timeout=exit_timeout)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_compat.py", line 180, in _wait_all
+    raise exc
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\progress.py", line 64, in loop_printing_operation_stats
+    async with asyncio_compat.open_task_group() as task_group:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\contextlib.py", line 217, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_compat.py", line 240, in open_task_group
+    await task_group._wait_all(race=race, timeout=exit_timeout)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\asyncio_compat.py", line 180, in _wait_all
+    raise exc
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\progress.py", line 44, in loop_update_screen
+    progress.update(stats)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\progress.py", line 121, in update
+    self._printer.display(line)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\printer.py", line 314, in display
+    self._display_fn_mapping(level)(text)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\errors\term.py", line 196, in termlog
+    _log(
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\errors\term.py", line 472, in _log
+    click.echo(string, file=sys.stderr, nl=newline)
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\click\utils.py", line 321, in echo
+    file.write(out)  # type: ignore
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\project1\.conda\envs\ts-cemre\Lib\site-packages\wandb\sdk\lib\console_capture.py", line 171, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2026-11-25 00:16:00,158 INFO    wandb-AsyncioManager-main:10040 [service_client.py:_forward_responses():80] Reached EOF.
+2026-11-25 00:16:00,160 INFO    wandb-AsyncioManager-main:10040 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

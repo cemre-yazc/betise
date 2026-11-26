@@ -1,0 +1,20 @@
+{
+  "base_components": [
+    "egarch"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 1,
+  "feature_components": [],
+  "length_range": [
+    200,
+    500
+  ],
+  "mode": "requested",
+  "requested_num_series": 4,
+  "seed": 11420010,
+  "shard_count": 1,
+  "shard_size": 4,
+  "total_recipes": 1,
+  "total_series": 4,
+  "variants_per_type": 3
+}

@@ -1,0 +1,22 @@
+{
+  "base_components": [
+    "multiple_seasonality"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 2,
+  "feature_components": [
+    "contextual_anomaly"
+  ],
+  "length_range": [
+    200,
+    500
+  ],
+  "mode": "requested",
+  "requested_num_series": 20,
+  "seed": 1420036,
+  "shard_count": 1,
+  "shard_size": 20,
+  "total_recipes": 3,
+  "total_series": 20,
+  "variants_per_type": 3
+}

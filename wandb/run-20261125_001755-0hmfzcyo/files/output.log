@@ -1,0 +1,1110 @@
+  batch=1000/30000 step=1000 loss=0.09742 grad_norm=2.645e-01 skipped=0
+  batch=2000/30000 step=2000 loss=0.21484 grad_norm=6.887e-01 skipped=0
+  batch=3000/30000 step=3000 loss=0.12129 grad_norm=3.273e-01 skipped=0
+  batch=4000/30000 step=4000 loss=0.13561 grad_norm=3.558e-01 skipped=0
+  batch=5000/30000 step=5000 loss=0.11993 grad_norm=6.402e-01 skipped=0
+  batch=6000/30000 step=6000 loss=0.02352 grad_norm=2.763e-01 skipped=0
+  batch=7000/30000 step=7000 loss=0.14305 grad_norm=7.058e-01 skipped=0
+  batch=8000/30000 step=8000 loss=0.02847 grad_norm=1.155e-01 skipped=0
+  batch=9000/30000 step=9000 loss=0.36257 grad_norm=1.230e+00 skipped=0
+  batch=10000/30000 step=10000 loss=0.27194 grad_norm=1.285e+00 skipped=0
+  batch=11000/30000 step=11000 loss=0.09755 grad_norm=6.955e-01 skipped=0
+  batch=12000/30000 step=12000 loss=0.23507 grad_norm=1.588e+00 skipped=0
+  batch=13000/30000 step=13000 loss=0.18938 grad_norm=1.156e+00 skipped=0
+  batch=14000/30000 step=14000 loss=0.10680 grad_norm=5.230e-01 skipped=0
+  batch=15000/30000 step=15000 loss=0.07170 grad_norm=4.172e-01 skipped=0
+  batch=16000/30000 step=16000 loss=0.21026 grad_norm=9.131e-01 skipped=0
+  batch=17000/30000 step=17000 loss=0.25957 grad_norm=9.928e-01 skipped=0
+  batch=18000/30000 step=18000 loss=0.12652 grad_norm=4.613e-01 skipped=0
+  batch=19000/30000 step=19000 loss=0.12683 grad_norm=4.105e-01 skipped=0
+  batch=20000/30000 step=20000 loss=0.06309 grad_norm=3.337e-01 skipped=0
+  batch=21000/30000 step=21000 loss=0.04586 grad_norm=2.080e-01 skipped=0
+  batch=22000/30000 step=22000 loss=0.06896 grad_norm=2.925e-01 skipped=0
+  batch=23000/30000 step=23000 loss=0.08658 grad_norm=2.020e-01 skipped=0
+  batch=24000/30000 step=24000 loss=0.05421 grad_norm=2.321e-01 skipped=0
+  batch=25000/30000 step=25000 loss=0.10249 grad_norm=7.740e-01 skipped=0
+  batch=26000/30000 step=26000 loss=0.15897 grad_norm=7.811e-01 skipped=0
+  batch=27000/30000 step=27000 loss=0.00870 grad_norm=9.124e-02 skipped=0
+  batch=28000/30000 step=28000 loss=0.08104 grad_norm=5.627e-01 skipped=0
+  batch=29000/30000 step=29000 loss=0.10481 grad_norm=5.666e-01 skipped=0
+  batch=30000/30000 step=30000 loss=0.03650 grad_norm=1.680e-01 skipped=0
+Epoch 01/30 | train_loss=0.1275 val_loss=0.1356 exact_macro_F1=0.1823 exact_micro_F1=0.1256 skipped=0 time=495s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.855 recall=0.576 F1=0.688
+  collective_anomaly: precision=0.300 recall=0.000 F1=0.000
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.643 recall=0.291 F1=0.400
+  variance_shift: precision=0.000 recall=0.000 F1=0.000
+  trend_shift: precision=0.901 recall=0.003 F1=0.005
+  batch=1000/30000 step=31000 loss=0.11053 grad_norm=3.488e-01 skipped=0
+  batch=2000/30000 step=32000 loss=0.05522 grad_norm=1.906e-01 skipped=0
+  batch=3000/30000 step=33000 loss=0.12726 grad_norm=4.688e-01 skipped=0
+  batch=4000/30000 step=34000 loss=0.11033 grad_norm=5.528e-01 skipped=0
+  batch=5000/30000 step=35000 loss=0.00514 grad_norm=1.102e-01 skipped=0
+  batch=6000/30000 step=36000 loss=0.24896 grad_norm=1.871e+00 skipped=0
+  batch=7000/30000 step=37000 loss=0.01776 grad_norm=1.637e-01 skipped=0
+  batch=8000/30000 step=38000 loss=0.04937 grad_norm=5.279e-01 skipped=0
+  batch=9000/30000 step=39000 loss=0.00306 grad_norm=5.427e-02 skipped=0
+  batch=10000/30000 step=40000 loss=0.11130 grad_norm=8.652e-01 skipped=0
+  batch=11000/30000 step=41000 loss=0.03132 grad_norm=1.780e-01 skipped=0
+  batch=12000/30000 step=42000 loss=0.02884 grad_norm=1.826e-01 skipped=0
+  batch=13000/30000 step=43000 loss=0.25148 grad_norm=1.078e+00 skipped=0
+  batch=14000/30000 step=44000 loss=0.04174 grad_norm=1.741e-01 skipped=0
+  batch=15000/30000 step=45000 loss=0.06072 grad_norm=1.418e-01 skipped=0
+  batch=16000/30000 step=46000 loss=0.11067 grad_norm=7.277e-01 skipped=0
+  batch=17000/30000 step=47000 loss=0.14905 grad_norm=5.548e-01 skipped=0
+  batch=18000/30000 step=48000 loss=0.01233 grad_norm=1.366e-01 skipped=0
+  batch=19000/30000 step=49000 loss=0.12458 grad_norm=3.699e-01 skipped=0
+  batch=20000/30000 step=50000 loss=0.08798 grad_norm=7.742e-01 skipped=0
+  batch=21000/30000 step=51000 loss=0.15557 grad_norm=1.685e+00 skipped=0
+  batch=22000/30000 step=52000 loss=0.02632 grad_norm=2.080e-01 skipped=0
+  batch=23000/30000 step=53000 loss=0.05151 grad_norm=1.896e-01 skipped=0
+  batch=24000/30000 step=54000 loss=0.06506 grad_norm=2.767e-01 skipped=0
+  batch=25000/30000 step=55000 loss=0.13451 grad_norm=8.714e-01 skipped=0
+  batch=26000/30000 step=56000 loss=0.03498 grad_norm=2.133e-01 skipped=0
+  batch=27000/30000 step=57000 loss=0.28889 grad_norm=1.385e+00 skipped=0
+  batch=28000/30000 step=58000 loss=0.16049 grad_norm=1.174e+00 skipped=0
+  batch=29000/30000 step=59000 loss=0.08601 grad_norm=3.752e-01 skipped=0
+  batch=30000/30000 step=60000 loss=0.12832 grad_norm=4.545e-01 skipped=0
+Epoch 02/30 | train_loss=0.1095 val_loss=0.1160 exact_macro_F1=0.2033 exact_micro_F1=0.2121 skipped=0 time=477s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.963 recall=0.451 F1=0.615
+  collective_anomaly: precision=0.987 recall=0.011 F1=0.022
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.889 recall=0.181 F1=0.301
+  variance_shift: precision=0.000 recall=0.000 F1=0.000
+  trend_shift: precision=0.830 recall=0.170 F1=0.283
+  batch=1000/30000 step=61000 loss=0.02899 grad_norm=2.543e-01 skipped=0
+  batch=2000/30000 step=62000 loss=0.07479 grad_norm=2.860e-01 skipped=0
+  batch=3000/30000 step=63000 loss=0.04758 grad_norm=3.843e-01 skipped=0
+  batch=4000/30000 step=64000 loss=0.13070 grad_norm=5.357e-01 skipped=0
+  batch=5000/30000 step=65000 loss=0.18433 grad_norm=1.236e+00 skipped=0
+  batch=6000/30000 step=66000 loss=0.07182 grad_norm=4.524e-01 skipped=0
+  batch=7000/30000 step=67000 loss=0.08966 grad_norm=1.856e-01 skipped=0
+  batch=8000/30000 step=68000 loss=0.01979 grad_norm=3.591e-01 skipped=0
+  batch=9000/30000 step=69000 loss=0.18966 grad_norm=5.804e-01 skipped=0
+  batch=10000/30000 step=70000 loss=0.05928 grad_norm=5.140e-01 skipped=0
+  batch=11000/30000 step=71000 loss=0.00558 grad_norm=6.902e-02 skipped=0
+  batch=12000/30000 step=72000 loss=0.09189 grad_norm=3.902e-01 skipped=0
+  batch=13000/30000 step=73000 loss=0.06947 grad_norm=3.644e-01 skipped=0
+  batch=14000/30000 step=74000 loss=0.07547 grad_norm=6.128e-01 skipped=0
+  batch=15000/30000 step=75000 loss=0.12274 grad_norm=1.011e+00 skipped=0
+  batch=16000/30000 step=76000 loss=0.04169 grad_norm=2.660e-01 skipped=0
+  batch=17000/30000 step=77000 loss=0.10876 grad_norm=1.208e+00 skipped=0
+  batch=18000/30000 step=78000 loss=0.08080 grad_norm=4.609e-01 skipped=0
+  batch=19000/30000 step=79000 loss=0.01662 grad_norm=1.531e-01 skipped=0
+  batch=20000/30000 step=80000 loss=0.08587 grad_norm=7.703e-01 skipped=0
+  batch=21000/30000 step=81000 loss=0.05690 grad_norm=1.125e+00 skipped=0
+  batch=22000/30000 step=82000 loss=0.09031 grad_norm=1.488e-01 skipped=0
+  batch=23000/30000 step=83000 loss=0.05580 grad_norm=4.782e-01 skipped=0
+  batch=24000/30000 step=84000 loss=0.06207 grad_norm=4.582e-01 skipped=0
+  batch=25000/30000 step=85000 loss=0.50181 grad_norm=2.723e+00 skipped=0
+  batch=26000/30000 step=86000 loss=0.10584 grad_norm=4.906e-01 skipped=0
+  batch=27000/30000 step=87000 loss=0.09102 grad_norm=2.560e-01 skipped=0
+  batch=28000/30000 step=88000 loss=0.07972 grad_norm=4.396e-01 skipped=0
+  batch=29000/30000 step=89000 loss=0.00264 grad_norm=3.424e-02 skipped=0
+  batch=30000/30000 step=90000 loss=0.02062 grad_norm=1.461e-01 skipped=0
+Epoch 03/30 | train_loss=0.1014 val_loss=0.1119 exact_macro_F1=0.3012 exact_micro_F1=0.3915 skipped=0 time=470s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.898 recall=0.628 F1=0.739
+  collective_anomaly: precision=0.967 recall=0.060 F1=0.113
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.865 recall=0.280 F1=0.423
+  variance_shift: precision=0.993 recall=0.002 F1=0.004
+  trend_shift: precision=0.664 recall=0.438 F1=0.528
+  batch=1000/30000 step=91000 loss=0.08363 grad_norm=2.910e-01 skipped=0
+  batch=2000/30000 step=92000 loss=0.05235 grad_norm=2.969e-01 skipped=0
+  batch=3000/30000 step=93000 loss=0.06695 grad_norm=2.649e-01 skipped=0
+  batch=4000/30000 step=94000 loss=0.34288 grad_norm=9.115e-01 skipped=0
+  batch=5000/30000 step=95000 loss=0.14315 grad_norm=8.577e-01 skipped=0
+  batch=6000/30000 step=96000 loss=0.03573 grad_norm=2.743e-01 skipped=0
+  batch=7000/30000 step=97000 loss=0.19963 grad_norm=8.819e-01 skipped=0
+  batch=8000/30000 step=98000 loss=0.03401 grad_norm=3.110e-01 skipped=0
+  batch=9000/30000 step=99000 loss=0.03052 grad_norm=2.788e-01 skipped=0
+  batch=10000/30000 step=100000 loss=0.00387 grad_norm=6.348e-02 skipped=0
+  batch=11000/30000 step=101000 loss=0.29570 grad_norm=2.552e+00 skipped=0
+  batch=12000/30000 step=102000 loss=0.25962 grad_norm=1.273e+00 skipped=0
+  batch=13000/30000 step=103000 loss=0.09798 grad_norm=7.109e-01 skipped=0
+  batch=14000/30000 step=104000 loss=0.02671 grad_norm=3.803e-01 skipped=0
+  batch=15000/30000 step=105000 loss=0.05153 grad_norm=2.676e-01 skipped=0
+  batch=16000/30000 step=106000 loss=0.02993 grad_norm=1.693e-01 skipped=0
+  batch=17000/30000 step=107000 loss=0.15364 grad_norm=5.924e-01 skipped=0
+  batch=18000/30000 step=108000 loss=0.10940 grad_norm=6.471e-01 skipped=0
+  batch=19000/30000 step=109000 loss=0.02745 grad_norm=2.246e-01 skipped=0
+  batch=20000/30000 step=110000 loss=0.02585 grad_norm=3.017e-01 skipped=0
+  batch=21000/30000 step=111000 loss=0.07191 grad_norm=2.219e-01 skipped=0
+  batch=22000/30000 step=112000 loss=0.00195 grad_norm=2.486e-02 skipped=0
+  batch=23000/30000 step=113000 loss=0.03205 grad_norm=3.766e-01 skipped=0
+  batch=24000/30000 step=114000 loss=0.09417 grad_norm=1.612e+00 skipped=0
+  batch=25000/30000 step=115000 loss=0.09954 grad_norm=5.427e-01 skipped=0
+  batch=26000/30000 step=116000 loss=0.00412 grad_norm=6.218e-02 skipped=0
+  batch=27000/30000 step=117000 loss=0.04727 grad_norm=8.586e-02 skipped=0
+  batch=28000/30000 step=118000 loss=0.02346 grad_norm=2.193e-01 skipped=0
+  batch=29000/30000 step=119000 loss=0.08753 grad_norm=3.351e-01 skipped=0
+  batch=30000/30000 step=120000 loss=0.02965 grad_norm=1.881e-01 skipped=0
+Epoch 04/30 | train_loss=0.0963 val_loss=0.1086 exact_macro_F1=0.3791 exact_micro_F1=0.4090 skipped=0 time=475s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.679 recall=0.797 F1=0.733
+  collective_anomaly: precision=0.629 recall=0.281 F1=0.388
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.744 recall=0.459 F1=0.568
+  variance_shift: precision=0.612 recall=0.092 F1=0.159
+  trend_shift: precision=0.738 recall=0.300 F1=0.426
+  batch=1000/30000 step=121000 loss=0.15044 grad_norm=8.959e-01 skipped=0
+  batch=2000/30000 step=122000 loss=0.00892 grad_norm=1.033e-01 skipped=0
+  batch=3000/30000 step=123000 loss=0.05349 grad_norm=2.957e-01 skipped=0
+  batch=4000/30000 step=124000 loss=0.03276 grad_norm=3.575e-01 skipped=0
+  batch=5000/30000 step=125000 loss=0.11120 grad_norm=6.323e-01 skipped=0
+  batch=6000/30000 step=126000 loss=0.12398 grad_norm=7.893e-01 skipped=0
+  batch=7000/30000 step=127000 loss=0.10099 grad_norm=6.873e-01 skipped=0
+  batch=8000/30000 step=128000 loss=0.08455 grad_norm=4.440e-01 skipped=0
+  batch=9000/30000 step=129000 loss=0.28126 grad_norm=3.281e+00 skipped=0
+  batch=10000/30000 step=130000 loss=0.02939 grad_norm=3.377e-01 skipped=0
+  batch=11000/30000 step=131000 loss=0.19134 grad_norm=1.723e+00 skipped=0
+  batch=12000/30000 step=132000 loss=0.05535 grad_norm=2.386e-01 skipped=0
+  batch=13000/30000 step=133000 loss=0.20515 grad_norm=1.157e+00 skipped=0
+  batch=14000/30000 step=134000 loss=0.20111 grad_norm=9.550e-01 skipped=0
+  batch=15000/30000 step=135000 loss=0.00588 grad_norm=6.766e-02 skipped=0
+  batch=16000/30000 step=136000 loss=0.00173 grad_norm=2.553e-02 skipped=0
+  batch=17000/30000 step=137000 loss=0.07133 grad_norm=3.593e-01 skipped=0
+  batch=18000/30000 step=138000 loss=0.06223 grad_norm=5.704e-01 skipped=0
+  batch=19000/30000 step=139000 loss=0.05833 grad_norm=4.861e-01 skipped=0
+  batch=20000/30000 step=140000 loss=0.01749 grad_norm=2.263e-01 skipped=0
+  batch=21000/30000 step=141000 loss=0.34456 grad_norm=3.762e+00 skipped=0
+  batch=22000/30000 step=142000 loss=0.14840 grad_norm=6.144e-01 skipped=0
+  batch=23000/30000 step=143000 loss=0.06751 grad_norm=3.376e-01 skipped=0
+  batch=24000/30000 step=144000 loss=0.06287 grad_norm=2.571e-01 skipped=0
+  batch=25000/30000 step=145000 loss=0.09156 grad_norm=8.017e-01 skipped=0
+  batch=26000/30000 step=146000 loss=0.01396 grad_norm=9.341e-02 skipped=0
+  batch=27000/30000 step=147000 loss=0.03444 grad_norm=3.277e-01 skipped=0
+  batch=28000/30000 step=148000 loss=0.00383 grad_norm=4.967e-02 skipped=0
+  batch=29000/30000 step=149000 loss=0.11108 grad_norm=5.658e-01 skipped=0
+  batch=30000/30000 step=150000 loss=0.05226 grad_norm=2.459e-01 skipped=0
+Epoch 05/30 | train_loss=0.0925 val_loss=0.1033 exact_macro_F1=0.3830 exact_micro_F1=0.4630 skipped=0 time=472s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.937 recall=0.674 F1=0.784
+  collective_anomaly: precision=0.987 recall=0.201 F1=0.334
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.888 recall=0.346 F1=0.498
+  variance_shift: precision=0.936 recall=0.055 F1=0.104
+  trend_shift: precision=0.689 recall=0.498 F1=0.578
+  batch=1000/30000 step=151000 loss=0.08509 grad_norm=6.678e-01 skipped=0
+  batch=2000/30000 step=152000 loss=0.00847 grad_norm=1.018e-01 skipped=0
+  batch=3000/30000 step=153000 loss=0.00077 grad_norm=1.178e-02 skipped=0
+  batch=4000/30000 step=154000 loss=0.00927 grad_norm=9.861e-02 skipped=0
+  batch=5000/30000 step=155000 loss=0.36982 grad_norm=1.429e+00 skipped=0
+  batch=6000/30000 step=156000 loss=0.03299 grad_norm=2.279e-01 skipped=0
+  batch=7000/30000 step=157000 loss=0.07265 grad_norm=5.247e-01 skipped=0
+  batch=8000/30000 step=158000 loss=0.03749 grad_norm=9.658e-02 skipped=0
+  batch=9000/30000 step=159000 loss=0.01996 grad_norm=3.202e-01 skipped=0
+  batch=10000/30000 step=160000 loss=0.05503 grad_norm=3.610e-01 skipped=0
+  batch=11000/30000 step=161000 loss=0.03950 grad_norm=4.701e-01 skipped=0
+  batch=12000/30000 step=162000 loss=0.05681 grad_norm=1.209e-01 skipped=0
+  batch=13000/30000 step=163000 loss=0.05474 grad_norm=1.527e-01 skipped=0
+  batch=14000/30000 step=164000 loss=0.03141 grad_norm=8.287e-01 skipped=0
+  batch=15000/30000 step=165000 loss=0.39517 grad_norm=1.172e+00 skipped=0
+  batch=16000/30000 step=166000 loss=0.08933 grad_norm=7.899e-01 skipped=0
+  batch=17000/30000 step=167000 loss=0.08052 grad_norm=2.698e-01 skipped=0
+  batch=18000/30000 step=168000 loss=0.01575 grad_norm=1.844e-01 skipped=0
+  batch=19000/30000 step=169000 loss=0.07746 grad_norm=2.746e-01 skipped=0
+  batch=20000/30000 step=170000 loss=0.05294 grad_norm=2.112e-01 skipped=0
+  batch=21000/30000 step=171000 loss=0.09343 grad_norm=3.118e-01 skipped=0
+  batch=22000/30000 step=172000 loss=0.06707 grad_norm=2.777e-01 skipped=0
+  batch=23000/30000 step=173000 loss=0.00952 grad_norm=9.115e-02 skipped=0
+  batch=24000/30000 step=174000 loss=0.15511 grad_norm=5.325e-01 skipped=0
+  batch=25000/30000 step=175000 loss=0.06063 grad_norm=2.550e-01 skipped=0
+  batch=26000/30000 step=176000 loss=0.12413 grad_norm=9.485e-01 skipped=0
+  batch=27000/30000 step=177000 loss=0.03652 grad_norm=1.443e-01 skipped=0
+  batch=28000/30000 step=178000 loss=0.09066 grad_norm=4.730e-01 skipped=0
+  batch=29000/30000 step=179000 loss=0.08395 grad_norm=6.091e-01 skipped=0
+  batch=30000/30000 step=180000 loss=0.02214 grad_norm=2.026e-01 skipped=0
+Epoch 06/30 | train_loss=0.0884 val_loss=0.1047 exact_macro_F1=0.3566 exact_micro_F1=0.3312 skipped=0 time=475s
+  point_anomaly: precision=0.916 recall=0.713 F1=0.802
+  collective_anomaly: precision=0.986 recall=0.239 F1=0.384
+  contextual_anomaly: precision=0.000 recall=0.000 F1=0.000
+  mean_shift: precision=0.949 recall=0.212 F1=0.346
+  variance_shift: precision=0.792 recall=0.149 F1=0.250
+  trend_shift: precision=0.881 recall=0.224 F1=0.357
+  batch=1000/30000 step=181000 loss=0.07653 grad_norm=4.456e-01 skipped=0
+  batch=2000/30000 step=182000 loss=0.05721 grad_norm=1.697e-01 skipped=0
+  batch=3000/30000 step=183000 loss=0.00246 grad_norm=7.393e-02 skipped=0
+  batch=4000/30000 step=184000 loss=0.16370 grad_norm=7.789e-01 skipped=0
+  batch=5000/30000 step=185000 loss=0.22495 grad_norm=7.426e-01 skipped=0
+  batch=6000/30000 step=186000 loss=0.13307 grad_norm=3.644e-01 skipped=0
+  batch=7000/30000 step=187000 loss=0.00155 grad_norm=2.259e-02 skipped=0
+  batch=8000/30000 step=188000 loss=0.10204 grad_norm=8.996e-01 skipped=0
+  batch=9000/30000 step=189000 loss=0.09293 grad_norm=6.138e-01 skipped=0
+  batch=10000/30000 step=190000 loss=0.10065 grad_norm=1.152e+00 skipped=0
+  batch=11000/30000 step=191000 loss=0.00147 grad_norm=1.999e-02 skipped=0
+  batch=12000/30000 step=192000 loss=0.02694 grad_norm=2.611e-01 skipped=0
+  batch=13000/30000 step=193000 loss=0.05177 grad_norm=1.076e-01 skipped=0
+  batch=14000/30000 step=194000 loss=0.00710 grad_norm=9.591e-02 skipped=0
+  batch=15000/30000 step=195000 loss=0.00238 grad_norm=3.589e-02 skipped=0
+  batch=16000/30000 step=196000 loss=0.07529 grad_norm=2.528e-01 skipped=0
+  batch=17000/30000 step=197000 loss=0.00124 grad_norm=2.011e-02 skipped=0
+  batch=18000/30000 step=198000 loss=0.23141 grad_norm=1.677e+00 skipped=0
+  batch=19000/30000 step=199000 loss=0.54225 grad_norm=2.245e+00 skipped=0
+  batch=20000/30000 step=200000 loss=0.07028 grad_norm=5.814e-01 skipped=0
+  batch=21000/30000 step=201000 loss=0.00665 grad_norm=8.785e-02 skipped=0
+  batch=22000/30000 step=202000 loss=0.03809 grad_norm=1.422e-01 skipped=0
+  batch=23000/30000 step=203000 loss=0.02840 grad_norm=2.061e-01 skipped=0
+  batch=24000/30000 step=204000 loss=0.02231 grad_norm=4.571e-01 skipped=0
+  batch=25000/30000 step=205000 loss=0.21849 grad_norm=1.495e+00 skipped=0
+  batch=26000/30000 step=206000 loss=0.05953 grad_norm=2.559e-01 skipped=0
+  batch=27000/30000 step=207000 loss=0.05325 grad_norm=2.208e-01 skipped=0
+  batch=28000/30000 step=208000 loss=0.23673 grad_norm=1.142e+00 skipped=0
+  batch=29000/30000 step=209000 loss=0.04079 grad_norm=4.604e-01 skipped=0
+  batch=30000/30000 step=210000 loss=0.00105 grad_norm=1.530e-02 skipped=0
+Epoch 07/30 | train_loss=0.0859 val_loss=0.0986 exact_macro_F1=0.4148 exact_micro_F1=0.4641 skipped=0 time=477s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.766 recall=0.802 F1=0.784
+  collective_anomaly: precision=0.808 recall=0.351 F1=0.489
+  contextual_anomaly: precision=0.537 recall=0.001 F1=0.003
+  mean_shift: precision=0.756 recall=0.439 F1=0.555
+  variance_shift: precision=0.936 recall=0.064 F1=0.120
+  trend_shift: precision=0.774 recall=0.413 F1=0.539
+  batch=1000/30000 step=211000 loss=0.15250 grad_norm=5.430e-01 skipped=0
+  batch=2000/30000 step=212000 loss=0.00647 grad_norm=2.981e-02 skipped=0
+  batch=3000/30000 step=213000 loss=0.16293 grad_norm=9.089e-01 skipped=0
+  batch=4000/30000 step=214000 loss=0.07688 grad_norm=3.523e-01 skipped=0
+  batch=5000/30000 step=215000 loss=0.02536 grad_norm=2.114e-01 skipped=0
+  batch=6000/30000 step=216000 loss=0.15821 grad_norm=2.918e+00 skipped=0
+  batch=7000/30000 step=217000 loss=0.03803 grad_norm=3.055e-01 skipped=0
+  batch=8000/30000 step=218000 loss=0.04448 grad_norm=2.659e+00 skipped=0
+  batch=9000/30000 step=219000 loss=0.00800 grad_norm=8.431e-02 skipped=0
+  batch=10000/30000 step=220000 loss=0.04639 grad_norm=1.686e-01 skipped=0
+  batch=11000/30000 step=221000 loss=0.05255 grad_norm=1.251e-01 skipped=0
+  batch=12000/30000 step=222000 loss=0.17067 grad_norm=1.632e+00 skipped=0
+  batch=13000/30000 step=223000 loss=0.44136 grad_norm=3.876e+00 skipped=0
+  batch=14000/30000 step=224000 loss=0.08507 grad_norm=2.728e-01 skipped=0
+  batch=15000/30000 step=225000 loss=0.10495 grad_norm=5.353e-01 skipped=0
+  batch=16000/30000 step=226000 loss=0.04566 grad_norm=7.030e-01 skipped=0
+  batch=17000/30000 step=227000 loss=0.22544 grad_norm=8.550e-01 skipped=0
+  batch=18000/30000 step=228000 loss=0.03101 grad_norm=1.683e-01 skipped=0
+  batch=19000/30000 step=229000 loss=0.00082 grad_norm=9.884e-03 skipped=0
+  batch=20000/30000 step=230000 loss=0.07549 grad_norm=2.558e-01 skipped=0
+  batch=21000/30000 step=231000 loss=0.10103 grad_norm=3.290e-01 skipped=0
+  batch=22000/30000 step=232000 loss=0.03560 grad_norm=8.248e-02 skipped=0
+  batch=23000/30000 step=233000 loss=0.08463 grad_norm=4.103e-01 skipped=0
+  batch=24000/30000 step=234000 loss=0.05893 grad_norm=3.043e-01 skipped=0
+  batch=25000/30000 step=235000 loss=0.03620 grad_norm=4.961e-01 skipped=0
+  batch=26000/30000 step=236000 loss=0.02653 grad_norm=2.209e-01 skipped=0
+  batch=27000/30000 step=237000 loss=0.05764 grad_norm=6.232e-01 skipped=0
+  batch=28000/30000 step=238000 loss=0.02859 grad_norm=1.354e-01 skipped=0
+  batch=29000/30000 step=239000 loss=0.13530 grad_norm=8.883e-01 skipped=0
+  batch=30000/30000 step=240000 loss=0.19764 grad_norm=1.579e+00 skipped=0
+Epoch 08/30 | train_loss=0.0837 val_loss=0.0989 exact_macro_F1=0.4654 exact_micro_F1=0.5081 skipped=0 time=479s | BEST POINTWISE F1
+  point_anomaly: precision=0.948 recall=0.696 F1=0.803
+  collective_anomaly: precision=0.889 recall=0.375 F1=0.528
+  contextual_anomaly: precision=0.375 recall=0.001 F1=0.001
+  mean_shift: precision=0.870 recall=0.430 F1=0.576
+  variance_shift: precision=0.551 recall=0.229 F1=0.324
+  trend_shift: precision=0.788 recall=0.436 F1=0.562
+  batch=1000/30000 step=241000 loss=0.07365 grad_norm=3.254e-01 skipped=0
+  batch=2000/30000 step=242000 loss=0.11098 grad_norm=4.121e-01 skipped=0
+  batch=3000/30000 step=243000 loss=0.04719 grad_norm=1.226e-01 skipped=0
+  batch=4000/30000 step=244000 loss=0.09333 grad_norm=8.979e-01 skipped=0
+  batch=5000/30000 step=245000 loss=0.01693 grad_norm=1.164e-01 skipped=0
+  batch=6000/30000 step=246000 loss=0.25933 grad_norm=1.421e+00 skipped=0
+  batch=7000/30000 step=247000 loss=0.11220 grad_norm=3.114e-01 skipped=0
+  batch=8000/30000 step=248000 loss=0.01191 grad_norm=1.769e-01 skipped=0
+  batch=9000/30000 step=249000 loss=0.40635 grad_norm=1.427e+00 skipped=0
+  batch=10000/30000 step=250000 loss=0.04943 grad_norm=1.546e-01 skipped=0
+  batch=11000/30000 step=251000 loss=0.30936 grad_norm=1.318e+00 skipped=0
+  batch=12000/30000 step=252000 loss=0.07578 grad_norm=2.232e-01 skipped=0
+  batch=13000/30000 step=253000 loss=0.18343 grad_norm=1.883e+00 skipped=0
+  batch=14000/30000 step=254000 loss=0.03709 grad_norm=5.429e-02 skipped=0
+  batch=15000/30000 step=255000 loss=0.08965 grad_norm=4.228e-01 skipped=0
+  batch=16000/30000 step=256000 loss=0.00158 grad_norm=2.098e-02 skipped=0
+  batch=17000/30000 step=257000 loss=0.08347 grad_norm=3.618e-01 skipped=0
+  batch=18000/30000 step=258000 loss=0.06510 grad_norm=3.264e-01 skipped=0
+  batch=19000/30000 step=259000 loss=0.03294 grad_norm=1.931e-01 skipped=0
+  batch=20000/30000 step=260000 loss=0.00307 grad_norm=3.919e-02 skipped=0
+  batch=21000/30000 step=261000 loss=0.07311 grad_norm=3.427e-01 skipped=0
+  batch=22000/30000 step=262000 loss=0.11726 grad_norm=1.492e+00 skipped=0
+  batch=23000/30000 step=263000 loss=0.02585 grad_norm=2.272e-01 skipped=0
+  batch=24000/30000 step=264000 loss=0.05226 grad_norm=1.784e-01 skipped=0
+  batch=25000/30000 step=265000 loss=0.01300 grad_norm=1.268e-01 skipped=0
+  batch=26000/30000 step=266000 loss=0.12885 grad_norm=1.056e+00 skipped=0
+  batch=27000/30000 step=267000 loss=0.06729 grad_norm=4.948e-01 skipped=0
+  batch=28000/30000 step=268000 loss=0.09180 grad_norm=4.832e-01 skipped=0
+  batch=29000/30000 step=269000 loss=0.13471 grad_norm=1.001e+00 skipped=0
+  batch=30000/30000 step=270000 loss=0.17429 grad_norm=6.722e-01 skipped=0
+Epoch 09/30 | train_loss=0.0815 val_loss=0.0917 exact_macro_F1=0.4584 exact_micro_F1=0.5200 skipped=0 time=473s | BEST LOSS
+  point_anomaly: precision=0.985 recall=0.566 F1=0.719
+  collective_anomaly: precision=0.920 recall=0.380 F1=0.537
+  contextual_anomaly: precision=0.647 recall=0.006 F1=0.012
+  mean_shift: precision=0.956 recall=0.291 F1=0.446
+  variance_shift: precision=0.714 recall=0.331 F1=0.452
+  trend_shift: precision=0.779 recall=0.467 F1=0.584
+  batch=1000/30000 step=271000 loss=0.07086 grad_norm=4.206e-01 skipped=0
+  batch=2000/30000 step=272000 loss=0.06213 grad_norm=1.986e-01 skipped=0
+  batch=3000/30000 step=273000 loss=0.07665 grad_norm=5.081e-01 skipped=0
+  batch=4000/30000 step=274000 loss=0.07410 grad_norm=7.333e-01 skipped=0
+  batch=5000/30000 step=275000 loss=0.00179 grad_norm=3.596e-02 skipped=0
+  batch=6000/30000 step=276000 loss=0.00061 grad_norm=1.808e-02 skipped=0
+  batch=7000/30000 step=277000 loss=0.03924 grad_norm=6.465e-02 skipped=0
+  batch=8000/30000 step=278000 loss=0.04310 grad_norm=3.031e-01 skipped=0
+  batch=9000/30000 step=279000 loss=0.00855 grad_norm=1.856e-01 skipped=0
+  batch=10000/30000 step=280000 loss=0.11937 grad_norm=9.873e-01 skipped=0
+  batch=11000/30000 step=281000 loss=0.00414 grad_norm=5.381e-02 skipped=0
+  batch=12000/30000 step=282000 loss=0.07371 grad_norm=7.583e-01 skipped=0
+  batch=13000/30000 step=283000 loss=0.00602 grad_norm=1.291e-01 skipped=0
+  batch=14000/30000 step=284000 loss=0.05514 grad_norm=1.695e-01 skipped=0
+  batch=15000/30000 step=285000 loss=0.01350 grad_norm=3.021e-01 skipped=0
+  batch=16000/30000 step=286000 loss=0.03671 grad_norm=2.621e-01 skipped=0
+  batch=17000/30000 step=287000 loss=0.12837 grad_norm=5.268e-01 skipped=0
+  batch=18000/30000 step=288000 loss=0.10178 grad_norm=4.886e-01 skipped=0
+  batch=19000/30000 step=289000 loss=0.06074 grad_norm=6.760e-01 skipped=0
+  batch=20000/30000 step=290000 loss=0.01559 grad_norm=1.691e-01 skipped=0
+  batch=21000/30000 step=291000 loss=0.16707 grad_norm=3.095e+00 skipped=0
+  batch=22000/30000 step=292000 loss=0.05539 grad_norm=2.519e-01 skipped=0
+  batch=23000/30000 step=293000 loss=0.00758 grad_norm=3.701e-02 skipped=0
+  batch=24000/30000 step=294000 loss=0.03133 grad_norm=4.026e-01 skipped=0
+  batch=25000/30000 step=295000 loss=0.00022 grad_norm=2.908e-03 skipped=0
+  batch=26000/30000 step=296000 loss=0.03275 grad_norm=1.987e-01 skipped=0
+  batch=27000/30000 step=297000 loss=0.00177 grad_norm=2.257e-02 skipped=0
+  batch=28000/30000 step=298000 loss=0.03967 grad_norm=2.815e-01 skipped=0
+  batch=29000/30000 step=299000 loss=0.04492 grad_norm=7.132e-01 skipped=0
+  batch=30000/30000 step=300000 loss=0.00317 grad_norm=4.568e-02 skipped=0
+Epoch 10/30 | train_loss=0.0797 val_loss=0.0925 exact_macro_F1=0.4733 exact_micro_F1=0.5557 skipped=0 time=475s | BEST POINTWISE F1
+  point_anomaly: precision=0.895 recall=0.725 F1=0.801
+  collective_anomaly: precision=0.949 recall=0.384 F1=0.547
+  contextual_anomaly: precision=0.636 recall=0.000 F1=0.001
+  mean_shift: precision=0.928 recall=0.405 F1=0.564
+  variance_shift: precision=0.866 recall=0.164 F1=0.276
+  trend_shift: precision=0.723 recall=0.591 F1=0.651
+  batch=1000/30000 step=301000 loss=0.32721 grad_norm=1.165e+00 skipped=0
+  batch=2000/30000 step=302000 loss=0.00021 grad_norm=3.800e-03 skipped=0
+  batch=3000/30000 step=303000 loss=0.10314 grad_norm=5.634e-01 skipped=0
+  batch=4000/30000 step=304000 loss=0.04102 grad_norm=4.285e-01 skipped=0
+  batch=5000/30000 step=305000 loss=0.04591 grad_norm=3.484e-01 skipped=0
+  batch=6000/30000 step=306000 loss=0.09944 grad_norm=6.899e-01 skipped=0
+  batch=7000/30000 step=307000 loss=0.05397 grad_norm=3.355e-01 skipped=0
+  batch=8000/30000 step=308000 loss=0.20299 grad_norm=2.332e+00 skipped=0
+  batch=9000/30000 step=309000 loss=0.00164 grad_norm=2.476e-02 skipped=0
+  batch=10000/30000 step=310000 loss=0.03460 grad_norm=4.982e-01 skipped=0
+  batch=11000/30000 step=311000 loss=0.04228 grad_norm=3.118e-01 skipped=0
+  batch=12000/30000 step=312000 loss=0.07857 grad_norm=9.592e-01 skipped=0
+  batch=13000/30000 step=313000 loss=0.07677 grad_norm=3.083e-01 skipped=0
+  batch=14000/30000 step=314000 loss=0.08876 grad_norm=8.624e-01 skipped=0
+  batch=15000/30000 step=315000 loss=0.07749 grad_norm=8.726e-01 skipped=0
+  batch=16000/30000 step=316000 loss=0.03381 grad_norm=1.874e-01 skipped=0
+  batch=17000/30000 step=317000 loss=0.02531 grad_norm=1.606e-01 skipped=0
+  batch=18000/30000 step=318000 loss=0.04554 grad_norm=1.326e-01 skipped=0
+  batch=19000/30000 step=319000 loss=0.09193 grad_norm=2.308e+00 skipped=0
+  batch=20000/30000 step=320000 loss=0.04944 grad_norm=1.249e-01 skipped=0
+  batch=21000/30000 step=321000 loss=0.05072 grad_norm=6.220e-01 skipped=0
+  batch=22000/30000 step=322000 loss=0.06819 grad_norm=8.877e-01 skipped=0
+  batch=23000/30000 step=323000 loss=0.15480 grad_norm=1.758e+00 skipped=0
+  batch=24000/30000 step=324000 loss=0.05953 grad_norm=7.328e-01 skipped=0
+  batch=25000/30000 step=325000 loss=0.03450 grad_norm=3.092e-02 skipped=0
+  batch=26000/30000 step=326000 loss=0.00115 grad_norm=1.205e-02 skipped=0
+  batch=27000/30000 step=327000 loss=0.06244 grad_norm=9.932e-01 skipped=0
+  batch=28000/30000 step=328000 loss=0.05413 grad_norm=3.714e-01 skipped=0
+  batch=29000/30000 step=329000 loss=0.17915 grad_norm=8.181e+00 skipped=0
+  batch=30000/30000 step=330000 loss=0.06443 grad_norm=5.898e-01 skipped=0
+Epoch 11/30 | train_loss=0.0780 val_loss=0.0883 exact_macro_F1=0.4524 exact_micro_F1=0.4870 skipped=0 time=478s | BEST LOSS
+  point_anomaly: precision=0.963 recall=0.669 F1=0.789
+  collective_anomaly: precision=0.973 recall=0.371 F1=0.537
+  contextual_anomaly: precision=0.833 recall=0.003 F1=0.006
+  mean_shift: precision=0.971 recall=0.277 F1=0.431
+  variance_shift: precision=0.784 recall=0.272 F1=0.404
+  trend_shift: precision=0.862 recall=0.401 F1=0.548
+  batch=1000/30000 step=331000 loss=0.06505 grad_norm=3.609e-01 skipped=0
+  batch=2000/30000 step=332000 loss=0.00303 grad_norm=1.117e-01 skipped=0
+  batch=3000/30000 step=333000 loss=0.06515 grad_norm=8.168e-01 skipped=0
+  batch=4000/30000 step=334000 loss=0.06435 grad_norm=5.793e-01 skipped=0
+  batch=5000/30000 step=335000 loss=0.04350 grad_norm=3.637e-01 skipped=0
+  batch=6000/30000 step=336000 loss=0.03702 grad_norm=5.223e-01 skipped=0
+  batch=7000/30000 step=337000 loss=0.01391 grad_norm=2.731e-01 skipped=0
+  batch=8000/30000 step=338000 loss=0.06539 grad_norm=1.853e-01 skipped=0
+  batch=9000/30000 step=339000 loss=0.07115 grad_norm=3.295e-01 skipped=0
+  batch=10000/30000 step=340000 loss=0.01996 grad_norm=1.208e-01 skipped=0
+  batch=11000/30000 step=341000 loss=0.23396 grad_norm=1.244e+00 skipped=0
+  batch=12000/30000 step=342000 loss=0.03647 grad_norm=1.923e-01 skipped=0
+  batch=13000/30000 step=343000 loss=0.02006 grad_norm=5.848e-01 skipped=0
+  batch=14000/30000 step=344000 loss=0.08884 grad_norm=1.564e+00 skipped=0
+  batch=15000/30000 step=345000 loss=0.00042 grad_norm=5.716e-03 skipped=0
+  batch=16000/30000 step=346000 loss=0.01315 grad_norm=3.978e-02 skipped=0
+  batch=17000/30000 step=347000 loss=0.00065 grad_norm=8.331e-03 skipped=0
+  batch=18000/30000 step=348000 loss=0.06260 grad_norm=8.477e-01 skipped=0
+  batch=19000/30000 step=349000 loss=0.17585 grad_norm=1.774e+00 skipped=0
+  batch=20000/30000 step=350000 loss=0.11211 grad_norm=1.039e+00 skipped=0
+  batch=21000/30000 step=351000 loss=0.04596 grad_norm=1.310e-01 skipped=0
+  batch=22000/30000 step=352000 loss=0.02241 grad_norm=3.542e-01 skipped=0
+  batch=23000/30000 step=353000 loss=0.27406 grad_norm=1.838e+00 skipped=0
+  batch=24000/30000 step=354000 loss=0.00079 grad_norm=1.149e-02 skipped=0
+  batch=25000/30000 step=355000 loss=0.05283 grad_norm=3.711e-01 skipped=0
+  batch=26000/30000 step=356000 loss=0.00040 grad_norm=5.625e-03 skipped=0
+  batch=27000/30000 step=357000 loss=0.02958 grad_norm=1.269e-01 skipped=0
+  batch=28000/30000 step=358000 loss=0.00014 grad_norm=2.506e-03 skipped=0
+  batch=29000/30000 step=359000 loss=0.04203 grad_norm=1.741e-01 skipped=0
+  batch=30000/30000 step=360000 loss=0.01957 grad_norm=2.693e-01 skipped=0
+Epoch 12/30 | train_loss=0.0759 val_loss=0.0910 exact_macro_F1=0.4737 exact_micro_F1=0.4784 skipped=0 time=473s | BEST POINTWISE F1
+  point_anomaly: precision=0.948 recall=0.694 F1=0.801
+  collective_anomaly: precision=0.826 recall=0.481 F1=0.608
+  contextual_anomaly: precision=0.780 recall=0.002 F1=0.005
+  mean_shift: precision=0.943 recall=0.427 F1=0.588
+  variance_shift: precision=0.889 recall=0.266 F1=0.410
+  trend_shift: precision=0.929 recall=0.280 F1=0.431
+  batch=1000/30000 step=361000 loss=0.03754 grad_norm=4.270e-01 skipped=0
+  batch=2000/30000 step=362000 loss=0.03613 grad_norm=2.211e-01 skipped=0
+  batch=3000/30000 step=363000 loss=0.05482 grad_norm=4.825e-01 skipped=0
+  batch=4000/30000 step=364000 loss=0.06202 grad_norm=2.329e-01 skipped=0
+  batch=5000/30000 step=365000 loss=0.08019 grad_norm=1.059e+00 skipped=0
+  batch=6000/30000 step=366000 loss=0.02371 grad_norm=1.559e-01 skipped=0
+  batch=7000/30000 step=367000 loss=0.23749 grad_norm=1.949e+00 skipped=0
+  batch=8000/30000 step=368000 loss=0.05935 grad_norm=5.979e-01 skipped=0
+  batch=9000/30000 step=369000 loss=0.35557 grad_norm=2.028e+00 skipped=0
+  batch=10000/30000 step=370000 loss=0.00054 grad_norm=9.096e-03 skipped=0
+  batch=11000/30000 step=371000 loss=0.04961 grad_norm=4.383e-01 skipped=0
+  batch=12000/30000 step=372000 loss=0.01715 grad_norm=5.205e-01 skipped=0
+  batch=13000/30000 step=373000 loss=0.01576 grad_norm=1.881e-01 skipped=0
+  batch=14000/30000 step=374000 loss=0.03919 grad_norm=6.049e-01 skipped=0
+  batch=15000/30000 step=375000 loss=0.11832 grad_norm=1.312e+00 skipped=0
+  batch=16000/30000 step=376000 loss=0.00058 grad_norm=1.004e-02 skipped=0
+  batch=17000/30000 step=377000 loss=0.13418 grad_norm=9.483e-01 skipped=0
+  batch=18000/30000 step=378000 loss=0.02330 grad_norm=1.031e-01 skipped=0
+  batch=19000/30000 step=379000 loss=0.05795 grad_norm=7.556e-01 skipped=0
+  batch=20000/30000 step=380000 loss=0.00043 grad_norm=5.909e-03 skipped=0
+  batch=21000/30000 step=381000 loss=0.11164 grad_norm=7.329e-01 skipped=0
+  batch=22000/30000 step=382000 loss=0.06130 grad_norm=2.876e-01 skipped=0
+  batch=23000/30000 step=383000 loss=0.04861 grad_norm=2.749e-01 skipped=0
+  batch=24000/30000 step=384000 loss=0.11563 grad_norm=1.113e+00 skipped=0
+  batch=25000/30000 step=385000 loss=0.08334 grad_norm=4.550e-01 skipped=0
+  batch=26000/30000 step=386000 loss=0.00944 grad_norm=4.814e-02 skipped=0
+  batch=27000/30000 step=387000 loss=0.08753 grad_norm=5.974e-01 skipped=0
+  batch=28000/30000 step=388000 loss=0.09644 grad_norm=5.733e-01 skipped=0
+  batch=29000/30000 step=389000 loss=0.08918 grad_norm=5.832e-01 skipped=0
+  batch=30000/30000 step=390000 loss=0.03989 grad_norm=7.020e-02 skipped=0
+Epoch 13/30 | train_loss=0.0740 val_loss=0.0932 exact_macro_F1=0.5234 exact_micro_F1=0.5688 skipped=0 time=475s | BEST POINTWISE F1
+  point_anomaly: precision=0.952 recall=0.653 F1=0.774
+  collective_anomaly: precision=0.868 recall=0.489 F1=0.626
+  contextual_anomaly: precision=0.593 recall=0.035 F1=0.065
+  mean_shift: precision=0.933 recall=0.361 F1=0.521
+  variance_shift: precision=0.544 recall=0.597 F1=0.569
+  trend_shift: precision=0.795 recall=0.463 F1=0.585
+  batch=1000/30000 step=391000 loss=0.00248 grad_norm=3.304e-02 skipped=0
+  batch=2000/30000 step=392000 loss=0.04845 grad_norm=2.637e-01 skipped=0
+  batch=3000/30000 step=393000 loss=0.39905 grad_norm=6.386e+00 skipped=0
+  batch=4000/30000 step=394000 loss=0.19110 grad_norm=1.118e+00 skipped=0
+  batch=5000/30000 step=395000 loss=0.12636 grad_norm=7.114e-01 skipped=0
+  batch=6000/30000 step=396000 loss=0.14489 grad_norm=5.107e-01 skipped=0
+  batch=7000/30000 step=397000 loss=0.08000 grad_norm=5.595e-01 skipped=0
+  batch=8000/30000 step=398000 loss=0.06563 grad_norm=4.650e-01 skipped=0
+  batch=9000/30000 step=399000 loss=0.09063 grad_norm=5.448e-01 skipped=0
+  batch=10000/30000 step=400000 loss=0.03665 grad_norm=2.961e-01 skipped=0
+  batch=11000/30000 step=401000 loss=0.00482 grad_norm=6.788e-02 skipped=0
+  batch=12000/30000 step=402000 loss=0.06802 grad_norm=6.082e-01 skipped=0
+  batch=13000/30000 step=403000 loss=0.13399 grad_norm=3.653e+00 skipped=0
+  batch=14000/30000 step=404000 loss=0.23521 grad_norm=3.163e+00 skipped=0
+  batch=15000/30000 step=405000 loss=0.29686 grad_norm=1.720e+00 skipped=0
+  batch=16000/30000 step=406000 loss=0.04484 grad_norm=2.861e-01 skipped=0
+  batch=17000/30000 step=407000 loss=0.09958 grad_norm=1.013e+00 skipped=0
+  batch=18000/30000 step=408000 loss=0.06585 grad_norm=4.327e-01 skipped=0
+  batch=19000/30000 step=409000 loss=0.31097 grad_norm=2.005e+00 skipped=0
+  batch=20000/30000 step=410000 loss=0.10234 grad_norm=4.579e-01 skipped=0
+  batch=21000/30000 step=411000 loss=0.01615 grad_norm=6.351e-02 skipped=0
+  batch=22000/30000 step=412000 loss=0.05082 grad_norm=4.324e-01 skipped=0
+  batch=23000/30000 step=413000 loss=0.02848 grad_norm=1.475e-01 skipped=0
+  batch=24000/30000 step=414000 loss=0.11630 grad_norm=7.820e-01 skipped=0
+  batch=25000/30000 step=415000 loss=0.01397 grad_norm=1.248e-01 skipped=0
+  batch=26000/30000 step=416000 loss=0.04448 grad_norm=2.630e-01 skipped=0
+  batch=27000/30000 step=417000 loss=0.07895 grad_norm=3.293e+00 skipped=0
+  batch=28000/30000 step=418000 loss=0.01007 grad_norm=1.759e-01 skipped=0
+  batch=29000/30000 step=419000 loss=0.00035 grad_norm=6.001e-03 skipped=0
+  batch=30000/30000 step=420000 loss=0.05253 grad_norm=2.099e-01 skipped=0
+Epoch 14/30 | train_loss=0.0719 val_loss=0.0853 exact_macro_F1=0.5307 exact_micro_F1=0.6277 skipped=0 time=458s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.978 recall=0.603 F1=0.746
+  collective_anomaly: precision=0.909 recall=0.489 F1=0.636
+  contextual_anomaly: precision=0.854 recall=0.015 F1=0.029
+  mean_shift: precision=0.977 recall=0.326 F1=0.488
+  variance_shift: precision=0.789 recall=0.467 F1=0.587
+  trend_shift: precision=0.742 recall=0.659 F1=0.698
+  batch=1000/30000 step=421000 loss=0.02219 grad_norm=1.798e-01 skipped=0
+  batch=2000/30000 step=422000 loss=0.11906 grad_norm=6.537e-01 skipped=0
+  batch=3000/30000 step=423000 loss=0.04482 grad_norm=3.981e-01 skipped=0
+  batch=4000/30000 step=424000 loss=0.05595 grad_norm=6.743e-01 skipped=0
+  batch=5000/30000 step=425000 loss=0.00027 grad_norm=4.581e-03 skipped=0
+  batch=6000/30000 step=426000 loss=0.00181 grad_norm=2.975e-02 skipped=0
+  batch=7000/30000 step=427000 loss=0.01605 grad_norm=1.652e-01 skipped=0
+  batch=8000/30000 step=428000 loss=0.00007 grad_norm=1.062e-03 skipped=0
+  batch=9000/30000 step=429000 loss=0.19083 grad_norm=3.452e+00 skipped=0
+  batch=10000/30000 step=430000 loss=0.05351 grad_norm=3.763e-01 skipped=0
+  batch=11000/30000 step=431000 loss=0.06419 grad_norm=3.750e-01 skipped=0
+  batch=12000/30000 step=432000 loss=0.10596 grad_norm=8.979e-01 skipped=0
+  batch=13000/30000 step=433000 loss=0.20290 grad_norm=1.123e+01 skipped=0
+  batch=14000/30000 step=434000 loss=0.02326 grad_norm=3.084e-01 skipped=0
+  batch=15000/30000 step=435000 loss=0.03598 grad_norm=3.502e-01 skipped=0
+  batch=16000/30000 step=436000 loss=0.11946 grad_norm=1.521e+00 skipped=0
+  batch=17000/30000 step=437000 loss=0.27414 grad_norm=3.527e+00 skipped=0
+  batch=18000/30000 step=438000 loss=0.00033 grad_norm=5.417e-03 skipped=0
+  batch=19000/30000 step=439000 loss=0.01204 grad_norm=6.322e-02 skipped=0
+  batch=20000/30000 step=440000 loss=0.00580 grad_norm=8.752e-02 skipped=0
+  batch=21000/30000 step=441000 loss=0.09871 grad_norm=1.231e+00 skipped=0
+  batch=22000/30000 step=442000 loss=0.01907 grad_norm=3.434e-01 skipped=0
+  batch=23000/30000 step=443000 loss=0.00131 grad_norm=2.541e-02 skipped=0
+  batch=24000/30000 step=444000 loss=0.09542 grad_norm=7.436e-01 skipped=0
+  batch=25000/30000 step=445000 loss=0.01656 grad_norm=2.297e-01 skipped=0
+  batch=26000/30000 step=446000 loss=0.15966 grad_norm=6.188e+00 skipped=0
+  batch=27000/30000 step=447000 loss=0.06003 grad_norm=3.666e-01 skipped=0
+  batch=28000/30000 step=448000 loss=0.10711 grad_norm=1.079e+00 skipped=0
+  batch=29000/30000 step=449000 loss=0.04339 grad_norm=1.204e+00 skipped=0
+  batch=30000/30000 step=450000 loss=0.01277 grad_norm=2.352e-01 skipped=0
+Epoch 15/30 | train_loss=0.0707 val_loss=0.0880 exact_macro_F1=0.5261 exact_micro_F1=0.5985 skipped=0 time=475s
+  point_anomaly: precision=0.970 recall=0.613 F1=0.751
+  collective_anomaly: precision=0.926 recall=0.481 F1=0.633
+  contextual_anomaly: precision=0.621 recall=0.049 F1=0.090
+  mean_shift: precision=0.967 recall=0.357 F1=0.522
+  variance_shift: precision=0.901 recall=0.335 F1=0.488
+  trend_shift: precision=0.772 recall=0.594 F1=0.672
+  batch=1000/30000 step=451000 loss=0.00252 grad_norm=6.366e-02 skipped=0
+  batch=2000/30000 step=452000 loss=0.05021 grad_norm=2.573e-01 skipped=0
+  batch=3000/30000 step=453000 loss=0.00031 grad_norm=4.616e-03 skipped=0
+  batch=4000/30000 step=454000 loss=0.06299 grad_norm=4.284e-01 skipped=0
+  batch=5000/30000 step=455000 loss=0.02860 grad_norm=2.582e-01 skipped=0
+  batch=6000/30000 step=456000 loss=0.08204 grad_norm=6.925e-01 skipped=0
+  batch=7000/30000 step=457000 loss=0.05115 grad_norm=3.545e-01 skipped=0
+  batch=8000/30000 step=458000 loss=0.02165 grad_norm=2.307e-01 skipped=0
+  batch=9000/30000 step=459000 loss=0.02072 grad_norm=1.439e-01 skipped=0
+  batch=10000/30000 step=460000 loss=0.11092 grad_norm=1.439e+00 skipped=0
+  batch=11000/30000 step=461000 loss=0.01505 grad_norm=7.192e-02 skipped=0
+  batch=12000/30000 step=462000 loss=0.03438 grad_norm=3.675e-01 skipped=0
+  batch=13000/30000 step=463000 loss=0.00017 grad_norm=2.935e-03 skipped=0
+  batch=14000/30000 step=464000 loss=0.07301 grad_norm=4.909e-01 skipped=0
+  batch=15000/30000 step=465000 loss=0.38367 grad_norm=6.505e+00 skipped=0
+  batch=16000/30000 step=466000 loss=0.17151 grad_norm=1.601e+00 skipped=0
+  batch=17000/30000 step=467000 loss=0.00022 grad_norm=4.513e-03 skipped=0
+  batch=18000/30000 step=468000 loss=0.06117 grad_norm=7.795e-01 skipped=0
+  batch=19000/30000 step=469000 loss=0.01276 grad_norm=1.325e-01 skipped=0
+  batch=20000/30000 step=470000 loss=0.00008 grad_norm=1.464e-03 skipped=0
+  batch=21000/30000 step=471000 loss=0.04588 grad_norm=3.940e-01 skipped=0
+  batch=22000/30000 step=472000 loss=0.00232 grad_norm=3.830e-02 skipped=0
+  batch=23000/30000 step=473000 loss=0.01406 grad_norm=1.995e-02 skipped=0
+  batch=24000/30000 step=474000 loss=0.03384 grad_norm=2.060e-01 skipped=0
+  batch=25000/30000 step=475000 loss=0.06985 grad_norm=4.046e-01 skipped=0
+  batch=26000/30000 step=476000 loss=0.02292 grad_norm=8.136e-01 skipped=0
+  batch=27000/30000 step=477000 loss=0.05166 grad_norm=3.435e-01 skipped=0
+  batch=28000/30000 step=478000 loss=0.04234 grad_norm=5.397e-02 skipped=0
+  batch=29000/30000 step=479000 loss=0.08488 grad_norm=1.006e+00 skipped=0
+  batch=30000/30000 step=480000 loss=0.03371 grad_norm=9.546e-02 skipped=0
+Epoch 16/30 | train_loss=0.0694 val_loss=0.0839 exact_macro_F1=0.5485 exact_micro_F1=0.6230 skipped=0 time=468s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.961 recall=0.675 F1=0.793
+  collective_anomaly: precision=0.961 recall=0.454 F1=0.617
+  contextual_anomaly: precision=0.851 recall=0.028 F1=0.054
+  mean_shift: precision=0.896 recall=0.625 F1=0.737
+  variance_shift: precision=0.935 recall=0.298 F1=0.452
+  trend_shift: precision=0.859 recall=0.508 F1=0.639
+  batch=1000/30000 step=481000 loss=0.03863 grad_norm=1.150e-01 skipped=0
+  batch=2000/30000 step=482000 loss=0.25807 grad_norm=2.114e+00 skipped=0
+  batch=3000/30000 step=483000 loss=0.04486 grad_norm=6.271e-01 skipped=0
+  batch=4000/30000 step=484000 loss=0.02426 grad_norm=1.779e-01 skipped=0
+  batch=5000/30000 step=485000 loss=0.03085 grad_norm=1.490e-01 skipped=0
+  batch=6000/30000 step=486000 loss=0.04153 grad_norm=6.811e-01 skipped=0
+  batch=7000/30000 step=487000 loss=0.02636 grad_norm=1.785e-01 skipped=0
+  batch=8000/30000 step=488000 loss=0.04506 grad_norm=2.825e-01 skipped=0
+  batch=9000/30000 step=489000 loss=0.07758 grad_norm=4.014e-01 skipped=0
+  batch=10000/30000 step=490000 loss=0.10180 grad_norm=9.229e-01 skipped=0
+  batch=11000/30000 step=491000 loss=0.02287 grad_norm=5.115e-02 skipped=0
+  batch=12000/30000 step=492000 loss=0.27712 grad_norm=1.129e+00 skipped=0
+  batch=13000/30000 step=493000 loss=0.00061 grad_norm=9.921e-03 skipped=0
+  batch=14000/30000 step=494000 loss=0.08394 grad_norm=2.703e-01 skipped=0
+  batch=15000/30000 step=495000 loss=0.06297 grad_norm=3.030e-01 skipped=0
+  batch=16000/30000 step=496000 loss=0.10800 grad_norm=1.211e+00 skipped=0
+  batch=17000/30000 step=497000 loss=0.02942 grad_norm=1.326e-01 skipped=0
+  batch=18000/30000 step=498000 loss=0.08343 grad_norm=1.058e+00 skipped=0
+  batch=19000/30000 step=499000 loss=0.11414 grad_norm=1.047e+00 skipped=0
+  batch=20000/30000 step=500000 loss=0.07031 grad_norm=9.211e-01 skipped=0
+  batch=21000/30000 step=501000 loss=0.05176 grad_norm=1.713e-01 skipped=0
+  batch=22000/30000 step=502000 loss=0.08564 grad_norm=4.903e-01 skipped=0
+  batch=23000/30000 step=503000 loss=0.02742 grad_norm=3.115e-01 skipped=0
+  batch=24000/30000 step=504000 loss=0.08049 grad_norm=1.730e+00 skipped=0
+  batch=25000/30000 step=505000 loss=0.00751 grad_norm=3.158e-01 skipped=0
+  batch=26000/30000 step=506000 loss=0.00014 grad_norm=2.177e-03 skipped=0
+  batch=27000/30000 step=507000 loss=0.00500 grad_norm=6.059e-02 skipped=0
+  batch=28000/30000 step=508000 loss=0.06829 grad_norm=3.974e-01 skipped=0
+  batch=29000/30000 step=509000 loss=0.07375 grad_norm=4.590e-01 skipped=0
+  batch=30000/30000 step=510000 loss=0.04159 grad_norm=2.739e-01 skipped=0
+Epoch 17/30 | train_loss=0.0670 val_loss=0.0777 exact_macro_F1=0.5778 exact_micro_F1=0.6362 skipped=0 time=471s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.955 recall=0.696 F1=0.805
+  collective_anomaly: precision=0.948 recall=0.529 F1=0.679
+  contextual_anomaly: precision=0.747 recall=0.069 F1=0.127
+  mean_shift: precision=0.934 recall=0.537 F1=0.682
+  variance_shift: precision=0.888 recall=0.355 F1=0.507
+  trend_shift: precision=0.818 recall=0.562 F1=0.667
+  batch=1000/30000 step=511000 loss=0.04727 grad_norm=1.163e-01 skipped=0
+  batch=2000/30000 step=512000 loss=0.00303 grad_norm=1.211e-01 skipped=0
+  batch=3000/30000 step=513000 loss=0.00891 grad_norm=4.537e-02 skipped=0
+  batch=4000/30000 step=514000 loss=0.22867 grad_norm=2.545e+00 skipped=0
+  batch=5000/30000 step=515000 loss=0.02611 grad_norm=1.992e-01 skipped=0
+  batch=6000/30000 step=516000 loss=0.01640 grad_norm=8.918e-02 skipped=0
+  batch=7000/30000 step=517000 loss=0.03582 grad_norm=1.571e-01 skipped=0
+  batch=8000/30000 step=518000 loss=0.05131 grad_norm=1.574e+00 skipped=0
+  batch=9000/30000 step=519000 loss=0.05090 grad_norm=2.053e-01 skipped=0
+  batch=10000/30000 step=520000 loss=0.04033 grad_norm=6.864e-01 skipped=0
+  batch=11000/30000 step=521000 loss=0.28516 grad_norm=2.290e+00 skipped=0
+  batch=12000/30000 step=522000 loss=0.03112 grad_norm=1.397e-01 skipped=0
+  batch=13000/30000 step=523000 loss=0.16364 grad_norm=8.520e-01 skipped=0
+  batch=14000/30000 step=524000 loss=0.03501 grad_norm=2.405e-01 skipped=0
+  batch=15000/30000 step=525000 loss=0.06303 grad_norm=1.024e-01 skipped=0
+  batch=16000/30000 step=526000 loss=0.04448 grad_norm=6.740e-02 skipped=0
+  batch=17000/30000 step=527000 loss=0.05257 grad_norm=1.062e-01 skipped=0
+  batch=18000/30000 step=528000 loss=0.14344 grad_norm=2.941e+00 skipped=0
+  batch=19000/30000 step=529000 loss=0.02747 grad_norm=1.437e-01 skipped=0
+  batch=20000/30000 step=530000 loss=0.06531 grad_norm=6.536e-01 skipped=0
+  batch=21000/30000 step=531000 loss=0.05384 grad_norm=8.470e-01 skipped=0
+  batch=22000/30000 step=532000 loss=0.08897 grad_norm=1.249e+00 skipped=0
+  batch=23000/30000 step=533000 loss=0.05081 grad_norm=3.630e-01 skipped=0
+  batch=24000/30000 step=534000 loss=0.02438 grad_norm=7.621e-01 skipped=0
+  batch=25000/30000 step=535000 loss=0.01063 grad_norm=1.978e-01 skipped=0
+  batch=26000/30000 step=536000 loss=0.06814 grad_norm=2.211e+00 skipped=0
+  batch=27000/30000 step=537000 loss=0.05519 grad_norm=3.592e-01 skipped=0
+  batch=28000/30000 step=538000 loss=0.24377 grad_norm=1.034e+00 skipped=0
+  batch=29000/30000 step=539000 loss=0.02014 grad_norm=1.891e-01 skipped=0
+  batch=30000/30000 step=540000 loss=0.12593 grad_norm=1.103e+00 skipped=0
+Epoch 18/30 | train_loss=0.0663 val_loss=0.0922 exact_macro_F1=0.4994 exact_micro_F1=0.4616 skipped=0 time=470s
+  point_anomaly: precision=0.953 recall=0.720 F1=0.820
+  collective_anomaly: precision=0.699 recall=0.664 F1=0.681
+  contextual_anomaly: precision=0.762 recall=0.076 F1=0.139
+  mean_shift: precision=0.925 recall=0.534 F1=0.677
+  variance_shift: precision=0.908 recall=0.222 F1=0.357
+  trend_shift: precision=0.932 recall=0.195 F1=0.322
+  batch=1000/30000 step=541000 loss=0.04154 grad_norm=2.843e-01 skipped=0
+  batch=2000/30000 step=542000 loss=0.14985 grad_norm=8.496e-01 skipped=0
+  batch=3000/30000 step=543000 loss=0.03434 grad_norm=4.338e-01 skipped=0
+  batch=4000/30000 step=544000 loss=0.01789 grad_norm=6.879e-01 skipped=0
+  batch=5000/30000 step=545000 loss=0.19334 grad_norm=1.417e+00 skipped=0
+  batch=6000/30000 step=546000 loss=0.05271 grad_norm=1.168e+00 skipped=0
+  batch=7000/30000 step=547000 loss=0.06741 grad_norm=6.096e-01 skipped=0
+  batch=8000/30000 step=548000 loss=0.21425 grad_norm=2.767e+00 skipped=0
+  batch=9000/30000 step=549000 loss=0.00597 grad_norm=9.175e-02 skipped=0
+  batch=10000/30000 step=550000 loss=0.04386 grad_norm=4.112e-01 skipped=0
+  batch=11000/30000 step=551000 loss=0.06480 grad_norm=1.050e+01 skipped=0
+  batch=12000/30000 step=552000 loss=0.00825 grad_norm=3.274e-02 skipped=0
+  batch=13000/30000 step=553000 loss=0.07040 grad_norm=3.693e-01 skipped=0
+  batch=14000/30000 step=554000 loss=0.50404 grad_norm=2.250e+00 skipped=0
+  batch=15000/30000 step=555000 loss=0.02546 grad_norm=3.784e-01 skipped=0
+  batch=16000/30000 step=556000 loss=0.00301 grad_norm=6.561e-02 skipped=0
+  batch=17000/30000 step=557000 loss=0.01857 grad_norm=5.855e-02 skipped=0
+  batch=18000/30000 step=558000 loss=0.01549 grad_norm=1.493e-01 skipped=0
+  batch=19000/30000 step=559000 loss=0.00463 grad_norm=6.382e-02 skipped=0
+  batch=20000/30000 step=560000 loss=0.15237 grad_norm=1.014e+00 skipped=0
+  batch=21000/30000 step=561000 loss=0.05556 grad_norm=1.038e+00 skipped=0
+  batch=22000/30000 step=562000 loss=0.02770 grad_norm=6.914e-02 skipped=0
+  batch=23000/30000 step=563000 loss=0.04336 grad_norm=4.132e-01 skipped=0
+  batch=24000/30000 step=564000 loss=0.03980 grad_norm=2.040e-01 skipped=0
+  batch=25000/30000 step=565000 loss=0.03853 grad_norm=2.282e-01 skipped=0
+  batch=26000/30000 step=566000 loss=0.12571 grad_norm=2.587e+00 skipped=0
+  batch=27000/30000 step=567000 loss=0.15012 grad_norm=1.342e+00 skipped=0
+  batch=28000/30000 step=568000 loss=0.01295 grad_norm=1.195e-01 skipped=0
+  batch=29000/30000 step=569000 loss=0.09883 grad_norm=1.019e+00 skipped=0
+  batch=30000/30000 step=570000 loss=0.07292 grad_norm=1.634e+00 skipped=0
+Epoch 19/30 | train_loss=0.0653 val_loss=0.0878 exact_macro_F1=0.5867 exact_micro_F1=0.6675 skipped=0 time=470s | BEST POINTWISE F1
+  point_anomaly: precision=0.968 recall=0.663 F1=0.787
+  collective_anomaly: precision=0.984 recall=0.433 F1=0.602
+  contextual_anomaly: precision=0.702 recall=0.082 F1=0.147
+  mean_shift: precision=0.842 recall=0.670 F1=0.746
+  variance_shift: precision=0.823 recall=0.411 F1=0.548
+  trend_shift: precision=0.784 recall=0.616 F1=0.690
+  batch=1000/30000 step=571000 loss=0.11496 grad_norm=1.499e+00 skipped=0
+  batch=2000/30000 step=572000 loss=0.07702 grad_norm=1.064e+00 skipped=0
+  batch=3000/30000 step=573000 loss=0.05048 grad_norm=8.590e-01 skipped=0
+  batch=4000/30000 step=574000 loss=0.01199 grad_norm=1.889e-01 skipped=0
+  batch=5000/30000 step=575000 loss=0.06545 grad_norm=9.359e-02 skipped=0
+  batch=6000/30000 step=576000 loss=0.03564 grad_norm=2.607e-01 skipped=0
+  batch=7000/30000 step=577000 loss=0.07178 grad_norm=6.188e-01 skipped=0
+  batch=8000/30000 step=578000 loss=0.06855 grad_norm=1.182e+00 skipped=0
+  batch=9000/30000 step=579000 loss=0.10170 grad_norm=8.522e-01 skipped=0
+  batch=10000/30000 step=580000 loss=0.05304 grad_norm=1.116e-01 skipped=0
+  batch=11000/30000 step=581000 loss=0.01362 grad_norm=1.235e-01 skipped=0
+  batch=12000/30000 step=582000 loss=0.25837 grad_norm=4.918e+00 skipped=0
+  batch=13000/30000 step=583000 loss=0.01700 grad_norm=1.569e-01 skipped=0
+  batch=14000/30000 step=584000 loss=0.06383 grad_norm=3.529e-01 skipped=0
+  batch=15000/30000 step=585000 loss=0.02183 grad_norm=8.528e-01 skipped=0
+  batch=16000/30000 step=586000 loss=0.10857 grad_norm=1.619e+00 skipped=0
+  batch=17000/30000 step=587000 loss=0.05596 grad_norm=4.014e-01 skipped=0
+  batch=18000/30000 step=588000 loss=0.04353 grad_norm=2.714e-01 skipped=0
+  batch=19000/30000 step=589000 loss=0.08812 grad_norm=8.903e-01 skipped=0
+  batch=20000/30000 step=590000 loss=0.17038 grad_norm=4.771e+00 skipped=0
+  batch=21000/30000 step=591000 loss=0.16756 grad_norm=1.883e+00 skipped=0
+  batch=22000/30000 step=592000 loss=0.00384 grad_norm=9.570e-02 skipped=0
+  batch=23000/30000 step=593000 loss=0.00010 grad_norm=1.488e-03 skipped=0
+  batch=24000/30000 step=594000 loss=0.02608 grad_norm=1.648e-01 skipped=0
+  batch=25000/30000 step=595000 loss=0.00094 grad_norm=1.486e-02 skipped=0
+  batch=26000/30000 step=596000 loss=0.09955 grad_norm=1.240e+00 skipped=0
+  batch=27000/30000 step=597000 loss=0.02812 grad_norm=1.750e-01 skipped=0
+  batch=28000/30000 step=598000 loss=0.07020 grad_norm=5.493e-01 skipped=0
+  batch=29000/30000 step=599000 loss=0.03124 grad_norm=3.151e-01 skipped=0
+  batch=30000/30000 step=600000 loss=0.04758 grad_norm=3.563e-01 skipped=0
+Epoch 20/30 | train_loss=0.0642 val_loss=0.0840 exact_macro_F1=0.5663 exact_micro_F1=0.5846 skipped=0 time=475s
+  point_anomaly: precision=0.962 recall=0.661 F1=0.784
+  collective_anomaly: precision=0.974 recall=0.495 F1=0.656
+  contextual_anomaly: precision=0.613 recall=0.141 F1=0.230
+  mean_shift: precision=0.976 recall=0.404 F1=0.571
+  variance_shift: precision=0.942 recall=0.402 F1=0.563
+  trend_shift: precision=0.899 recall=0.443 F1=0.593
+  batch=1000/30000 step=601000 loss=0.08142 grad_norm=6.954e-01 skipped=0
+  batch=2000/30000 step=602000 loss=0.07387 grad_norm=1.459e+00 skipped=0
+  batch=3000/30000 step=603000 loss=0.05151 grad_norm=6.523e-01 skipped=0
+  batch=4000/30000 step=604000 loss=0.16082 grad_norm=1.736e+00 skipped=0
+  batch=5000/30000 step=605000 loss=0.05209 grad_norm=3.137e-01 skipped=0
+  batch=6000/30000 step=606000 loss=0.16867 grad_norm=1.063e+00 skipped=0
+  batch=7000/30000 step=607000 loss=0.02410 grad_norm=2.088e-01 skipped=0
+  batch=8000/30000 step=608000 loss=0.00027 grad_norm=7.853e-03 skipped=0
+  batch=9000/30000 step=609000 loss=0.00105 grad_norm=1.853e-02 skipped=0
+  batch=10000/30000 step=610000 loss=0.00862 grad_norm=1.831e-01 skipped=0
+  batch=11000/30000 step=611000 loss=0.13063 grad_norm=2.006e+00 skipped=0
+  batch=12000/30000 step=612000 loss=0.01527 grad_norm=1.312e-01 skipped=0
+  batch=13000/30000 step=613000 loss=0.11215 grad_norm=2.438e+00 skipped=0
+  batch=14000/30000 step=614000 loss=0.26242 grad_norm=4.020e+00 skipped=0
+  batch=15000/30000 step=615000 loss=0.00992 grad_norm=6.931e-02 skipped=0
+  batch=16000/30000 step=616000 loss=0.20967 grad_norm=1.733e+00 skipped=0
+  batch=17000/30000 step=617000 loss=0.04587 grad_norm=9.686e-02 skipped=0
+  batch=18000/30000 step=618000 loss=0.32602 grad_norm=8.832e+00 skipped=0
+  batch=19000/30000 step=619000 loss=0.07032 grad_norm=3.815e-01 skipped=0
+  batch=20000/30000 step=620000 loss=0.00021 grad_norm=5.302e-03 skipped=0
+  batch=21000/30000 step=621000 loss=0.00231 grad_norm=4.217e-02 skipped=0
+  batch=22000/30000 step=622000 loss=0.00019 grad_norm=4.459e-03 skipped=0
+  batch=23000/30000 step=623000 loss=0.02557 grad_norm=1.418e-01 skipped=0
+  batch=24000/30000 step=624000 loss=0.04262 grad_norm=1.386e-01 skipped=0
+  batch=25000/30000 step=625000 loss=0.06730 grad_norm=7.236e-01 skipped=0
+  batch=26000/30000 step=626000 loss=0.05114 grad_norm=3.637e-01 skipped=0
+  batch=27000/30000 step=627000 loss=0.11967 grad_norm=8.357e-01 skipped=0
+  batch=28000/30000 step=628000 loss=0.31755 grad_norm=8.227e+00 skipped=0
+  batch=29000/30000 step=629000 loss=0.00432 grad_norm=1.863e-01 skipped=0
+  batch=30000/30000 step=630000 loss=0.00640 grad_norm=8.541e-02 skipped=0
+Epoch 21/30 | train_loss=0.0632 val_loss=0.0813 exact_macro_F1=0.6014 exact_micro_F1=0.6665 skipped=0 time=474s | BEST POINTWISE F1
+  point_anomaly: precision=0.966 recall=0.679 F1=0.798
+  collective_anomaly: precision=0.966 recall=0.561 F1=0.710
+  contextual_anomaly: precision=0.735 recall=0.102 F1=0.180
+  mean_shift: precision=0.894 recall=0.649 F1=0.752
+  variance_shift: precision=0.934 recall=0.317 F1=0.473
+  trend_shift: precision=0.805 recall=0.614 F1=0.697
+  batch=1000/30000 step=631000 loss=0.00212 grad_norm=4.889e-02 skipped=0
+  batch=2000/30000 step=632000 loss=0.02839 grad_norm=3.379e-01 skipped=0
+  batch=3000/30000 step=633000 loss=0.09278 grad_norm=1.085e+00 skipped=0
+  batch=4000/30000 step=634000 loss=0.09194 grad_norm=3.685e+00 skipped=0
+  batch=5000/30000 step=635000 loss=0.03195 grad_norm=2.864e-01 skipped=0
+  batch=6000/30000 step=636000 loss=0.05961 grad_norm=5.909e-01 skipped=0
+  batch=7000/30000 step=637000 loss=0.05242 grad_norm=9.877e-01 skipped=0
+  batch=8000/30000 step=638000 loss=0.04317 grad_norm=7.898e-01 skipped=0
+  batch=9000/30000 step=639000 loss=0.11021 grad_norm=9.315e-01 skipped=0
+  batch=10000/30000 step=640000 loss=0.05215 grad_norm=3.691e-01 skipped=0
+  batch=11000/30000 step=641000 loss=0.04218 grad_norm=2.996e-01 skipped=0
+  batch=12000/30000 step=642000 loss=0.04881 grad_norm=3.896e-01 skipped=0
+  batch=13000/30000 step=643000 loss=0.22783 grad_norm=1.851e+00 skipped=0
+  batch=14000/30000 step=644000 loss=0.05017 grad_norm=2.081e-01 skipped=0
+  batch=15000/30000 step=645000 loss=0.09829 grad_norm=5.471e-01 skipped=0
+  batch=16000/30000 step=646000 loss=0.04284 grad_norm=6.391e-02 skipped=0
+  batch=17000/30000 step=647000 loss=0.07344 grad_norm=7.244e-01 skipped=0
+  batch=18000/30000 step=648000 loss=0.02888 grad_norm=7.345e-02 skipped=0
+  batch=19000/30000 step=649000 loss=0.11979 grad_norm=1.534e+00 skipped=0
+  batch=20000/30000 step=650000 loss=0.05808 grad_norm=1.666e+00 skipped=0
+  batch=21000/30000 step=651000 loss=0.08413 grad_norm=4.907e-01 skipped=0
+  batch=22000/30000 step=652000 loss=0.02747 grad_norm=3.297e-01 skipped=0
+  batch=23000/30000 step=653000 loss=0.00239 grad_norm=4.029e-02 skipped=0
+  batch=24000/30000 step=654000 loss=0.03316 grad_norm=1.491e-01 skipped=0
+  batch=25000/30000 step=655000 loss=0.00014 grad_norm=2.623e-03 skipped=0
+  batch=26000/30000 step=656000 loss=0.00608 grad_norm=1.133e-01 skipped=0
+  batch=27000/30000 step=657000 loss=0.00453 grad_norm=9.952e-02 skipped=0
+  batch=28000/30000 step=658000 loss=0.01428 grad_norm=1.061e-01 skipped=0
+  batch=29000/30000 step=659000 loss=0.03805 grad_norm=1.997e-01 skipped=0
+  batch=30000/30000 step=660000 loss=0.06864 grad_norm=5.614e-01 skipped=0
+Epoch 22/30 | train_loss=0.0624 val_loss=0.0805 exact_macro_F1=0.6106 exact_micro_F1=0.6758 skipped=0 time=471s | BEST POINTWISE F1
+  point_anomaly: precision=0.942 recall=0.710 F1=0.810
+  collective_anomaly: precision=0.970 recall=0.546 F1=0.698
+  contextual_anomaly: precision=0.746 recall=0.105 F1=0.184
+  mean_shift: precision=0.821 recall=0.670 F1=0.738
+  variance_shift: precision=0.893 recall=0.378 F1=0.531
+  trend_shift: precision=0.794 recall=0.631 F1=0.703
+  batch=1000/30000 step=661000 loss=0.04334 grad_norm=4.290e-02 skipped=0
+  batch=2000/30000 step=662000 loss=0.06341 grad_norm=6.272e-01 skipped=0
+  batch=3000/30000 step=663000 loss=0.00101 grad_norm=1.849e-02 skipped=0
+  batch=4000/30000 step=664000 loss=0.02159 grad_norm=8.717e-02 skipped=0
+  batch=5000/30000 step=665000 loss=0.00246 grad_norm=6.130e-02 skipped=0
+  batch=6000/30000 step=666000 loss=0.04940 grad_norm=3.173e-01 skipped=0
+  batch=7000/30000 step=667000 loss=0.09528 grad_norm=1.031e+00 skipped=0
+  batch=8000/30000 step=668000 loss=0.00034 grad_norm=8.373e-03 skipped=0
+  batch=9000/30000 step=669000 loss=0.07016 grad_norm=5.483e-01 skipped=0
+  batch=10000/30000 step=670000 loss=0.00009 grad_norm=2.812e-03 skipped=0
+  batch=11000/30000 step=671000 loss=0.03160 grad_norm=3.975e-01 skipped=0
+  batch=12000/30000 step=672000 loss=0.04973 grad_norm=1.069e+00 skipped=0
+  batch=13000/30000 step=673000 loss=0.04467 grad_norm=9.664e-02 skipped=0
+  batch=14000/30000 step=674000 loss=0.04987 grad_norm=6.140e-01 skipped=0
+  batch=15000/30000 step=675000 loss=0.06826 grad_norm=1.985e-01 skipped=0
+  batch=16000/30000 step=676000 loss=0.00273 grad_norm=4.054e-02 skipped=0
+  batch=17000/30000 step=677000 loss=0.03560 grad_norm=2.241e-01 skipped=0
+  batch=18000/30000 step=678000 loss=0.01050 grad_norm=1.257e-01 skipped=0
+  batch=19000/30000 step=679000 loss=0.09096 grad_norm=6.550e-01 skipped=0
+  batch=20000/30000 step=680000 loss=0.09392 grad_norm=7.191e-01 skipped=0
+  batch=21000/30000 step=681000 loss=0.07743 grad_norm=5.650e-01 skipped=0
+  batch=22000/30000 step=682000 loss=0.21074 grad_norm=1.924e+00 skipped=0
+  batch=23000/30000 step=683000 loss=0.03920 grad_norm=1.797e-01 skipped=0
+  batch=24000/30000 step=684000 loss=0.05686 grad_norm=1.884e-01 skipped=0
+  batch=25000/30000 step=685000 loss=0.00005 grad_norm=8.068e-04 skipped=0
+  batch=26000/30000 step=686000 loss=0.02384 grad_norm=1.903e-01 skipped=0
+  batch=27000/30000 step=687000 loss=0.00005 grad_norm=1.077e-03 skipped=0
+  batch=28000/30000 step=688000 loss=0.03608 grad_norm=2.682e-01 skipped=0
+  batch=29000/30000 step=689000 loss=0.05099 grad_norm=5.602e-01 skipped=0
+  batch=30000/30000 step=690000 loss=0.14148 grad_norm=5.184e+00 skipped=0
+Epoch 23/30 | train_loss=0.0618 val_loss=0.0799 exact_macro_F1=0.5963 exact_micro_F1=0.6473 skipped=0 time=471s
+  point_anomaly: precision=0.946 recall=0.736 F1=0.828
+  collective_anomaly: precision=0.822 recall=0.678 F1=0.743
+  contextual_anomaly: precision=0.833 recall=0.077 F1=0.141
+  mean_shift: precision=0.967 recall=0.464 F1=0.627
+  variance_shift: precision=0.829 recall=0.412 F1=0.551
+  trend_shift: precision=0.845 recall=0.580 F1=0.688
+  batch=1000/30000 step=691000 loss=0.07357 grad_norm=2.382e-01 skipped=0
+  batch=2000/30000 step=692000 loss=0.02254 grad_norm=3.360e-01 skipped=0
+  batch=3000/30000 step=693000 loss=0.06361 grad_norm=6.343e-01 skipped=0
+  batch=4000/30000 step=694000 loss=0.01582 grad_norm=6.906e-02 skipped=0
+  batch=5000/30000 step=695000 loss=0.01663 grad_norm=3.304e-01 skipped=0
+  batch=6000/30000 step=696000 loss=0.05375 grad_norm=2.573e-01 skipped=0
+  batch=7000/30000 step=697000 loss=0.00047 grad_norm=1.303e-02 skipped=0
+  batch=8000/30000 step=698000 loss=0.01820 grad_norm=8.176e-02 skipped=0
+  batch=9000/30000 step=699000 loss=0.02758 grad_norm=2.996e-02 skipped=0
+  batch=10000/30000 step=700000 loss=0.00061 grad_norm=2.436e-02 skipped=0
+  batch=11000/30000 step=701000 loss=0.01251 grad_norm=1.585e-01 skipped=0
+  batch=12000/30000 step=702000 loss=0.00114 grad_norm=2.049e-02 skipped=0
+  batch=13000/30000 step=703000 loss=0.12292 grad_norm=2.088e+00 skipped=0
+  batch=14000/30000 step=704000 loss=0.00429 grad_norm=5.300e-02 skipped=0
+  batch=15000/30000 step=705000 loss=0.00829 grad_norm=2.225e-01 skipped=0
+  batch=16000/30000 step=706000 loss=0.06031 grad_norm=3.022e-01 skipped=0
+  batch=17000/30000 step=707000 loss=0.07428 grad_norm=6.709e-01 skipped=0
+  batch=18000/30000 step=708000 loss=0.01501 grad_norm=1.777e-01 skipped=0
+  batch=19000/30000 step=709000 loss=0.18624 grad_norm=1.897e+00 skipped=0
+  batch=20000/30000 step=710000 loss=0.02130 grad_norm=2.198e-01 skipped=0
+  batch=21000/30000 step=711000 loss=0.03538 grad_norm=3.701e-01 skipped=0
+  batch=22000/30000 step=712000 loss=0.02172 grad_norm=5.742e-02 skipped=0
+  batch=23000/30000 step=713000 loss=0.01164 grad_norm=4.592e-02 skipped=0
+  batch=24000/30000 step=714000 loss=0.00040 grad_norm=7.219e-03 skipped=0
+  batch=25000/30000 step=715000 loss=0.01182 grad_norm=5.921e-02 skipped=0
+  batch=26000/30000 step=716000 loss=0.09114 grad_norm=9.226e-01 skipped=0
+  batch=27000/30000 step=717000 loss=0.00529 grad_norm=1.191e-01 skipped=0
+  batch=28000/30000 step=718000 loss=0.03483 grad_norm=1.497e-01 skipped=0
+  batch=29000/30000 step=719000 loss=0.00071 grad_norm=1.842e-02 skipped=0
+  batch=30000/30000 step=720000 loss=0.01436 grad_norm=2.319e-01 skipped=0
+Epoch 24/30 | train_loss=0.0607 val_loss=0.0746 exact_macro_F1=0.6283 exact_micro_F1=0.6651 skipped=0 time=480s | BEST LOSS | BEST POINTWISE F1
+  point_anomaly: precision=0.950 recall=0.730 F1=0.826
+  collective_anomaly: precision=0.813 recall=0.689 F1=0.746
+  contextual_anomaly: precision=0.774 recall=0.107 F1=0.188
+  mean_shift: precision=0.896 recall=0.691 F1=0.780
+  variance_shift: precision=0.915 recall=0.473 F1=0.623
+  trend_shift: precision=0.906 recall=0.455 F1=0.606
+  batch=1000/30000 step=721000 loss=0.00023 grad_norm=4.177e-03 skipped=0
+  batch=2000/30000 step=722000 loss=0.07577 grad_norm=9.824e-01 skipped=0
+  batch=3000/30000 step=723000 loss=0.06747 grad_norm=9.214e-01 skipped=0
+  batch=4000/30000 step=724000 loss=0.00487 grad_norm=8.260e-02 skipped=0
+  batch=5000/30000 step=725000 loss=0.02504 grad_norm=2.822e-01 skipped=0
+  batch=6000/30000 step=726000 loss=0.07950 grad_norm=1.071e+00 skipped=0
+  batch=7000/30000 step=727000 loss=0.05799 grad_norm=3.524e-01 skipped=0
+  batch=8000/30000 step=728000 loss=0.00008 grad_norm=2.491e-03 skipped=0
+  batch=9000/30000 step=729000 loss=0.03401 grad_norm=1.277e-01 skipped=0
+  batch=10000/30000 step=730000 loss=0.03388 grad_norm=3.188e-01 skipped=0
+  batch=11000/30000 step=731000 loss=0.02071 grad_norm=4.263e-01 skipped=0
+  batch=12000/30000 step=732000 loss=0.12556 grad_norm=1.117e+00 skipped=0
+  batch=13000/30000 step=733000 loss=0.05637 grad_norm=5.178e-01 skipped=0
+  batch=14000/30000 step=734000 loss=0.03046 grad_norm=1.008e+00 skipped=0
+  batch=15000/30000 step=735000 loss=0.04979 grad_norm=1.312e-01 skipped=0
+  batch=16000/30000 step=736000 loss=0.08014 grad_norm=2.209e+00 skipped=0
+  batch=17000/30000 step=737000 loss=0.08521 grad_norm=8.963e+00 skipped=0
+  batch=18000/30000 step=738000 loss=0.06320 grad_norm=5.581e-01 skipped=0
+  batch=19000/30000 step=739000 loss=0.11375 grad_norm=1.420e+00 skipped=0
+  batch=20000/30000 step=740000 loss=0.12503 grad_norm=9.335e-01 skipped=0
+  batch=21000/30000 step=741000 loss=0.01523 grad_norm=1.527e-01 skipped=0
+  batch=22000/30000 step=742000 loss=0.04614 grad_norm=3.439e-01 skipped=0
+  batch=23000/30000 step=743000 loss=0.07836 grad_norm=3.382e-01 skipped=0
+  batch=24000/30000 step=744000 loss=0.07363 grad_norm=1.960e+01 skipped=0
+  batch=25000/30000 step=745000 loss=0.18034 grad_norm=3.596e+00 skipped=0
+  batch=26000/30000 step=746000 loss=0.04110 grad_norm=4.184e-02 skipped=0
+  batch=27000/30000 step=747000 loss=0.04634 grad_norm=4.172e-01 skipped=0
+  batch=28000/30000 step=748000 loss=0.14677 grad_norm=1.987e+00 skipped=0
+  batch=29000/30000 step=749000 loss=0.13954 grad_norm=1.530e+00 skipped=0
+  batch=30000/30000 step=750000 loss=0.00406 grad_norm=8.929e-02 skipped=0
+Epoch 25/30 | train_loss=0.0598 val_loss=0.0853 exact_macro_F1=0.6270 exact_micro_F1=0.6883 skipped=0 time=472s
+  point_anomaly: precision=0.903 recall=0.769 F1=0.830
+  collective_anomaly: precision=0.947 recall=0.607 F1=0.740
+  contextual_anomaly: precision=0.841 recall=0.097 F1=0.173
+  mean_shift: precision=0.928 recall=0.610 F1=0.736
+  variance_shift: precision=0.939 recall=0.412 F1=0.573
+  trend_shift: precision=0.788 recall=0.645 F1=0.709
+  batch=1000/30000 step=751000 loss=0.00773 grad_norm=2.801e-01 skipped=0
+  batch=2000/30000 step=752000 loss=0.02824 grad_norm=4.044e-01 skipped=0
+  batch=3000/30000 step=753000 loss=0.00038 grad_norm=1.131e-02 skipped=0
+  batch=4000/30000 step=754000 loss=0.10429 grad_norm=3.998e-01 skipped=0
+  batch=5000/30000 step=755000 loss=0.02422 grad_norm=6.369e-01 skipped=0
+  batch=6000/30000 step=756000 loss=0.02771 grad_norm=2.554e-02 skipped=0
+  batch=7000/30000 step=757000 loss=0.16205 grad_norm=9.319e-01 skipped=0
+  batch=8000/30000 step=758000 loss=0.05075 grad_norm=5.464e-01 skipped=0
+  batch=9000/30000 step=759000 loss=0.25278 grad_norm=4.140e+00 skipped=0
+  batch=10000/30000 step=760000 loss=0.18119 grad_norm=2.577e+00 skipped=0
+  batch=11000/30000 step=761000 loss=0.06194 grad_norm=3.551e-01 skipped=0
+  batch=12000/30000 step=762000 loss=0.05874 grad_norm=1.793e+00 skipped=0
+  batch=13000/30000 step=763000 loss=0.06545 grad_norm=5.732e-01 skipped=0
+  batch=14000/30000 step=764000 loss=0.03908 grad_norm=6.015e-02 skipped=0
+  batch=15000/30000 step=765000 loss=0.06585 grad_norm=7.208e-01 skipped=0
+  batch=16000/30000 step=766000 loss=0.04816 grad_norm=6.203e-02 skipped=0
+  batch=17000/30000 step=767000 loss=0.00003 grad_norm=5.422e-04 skipped=0
+  batch=18000/30000 step=768000 loss=0.10416 grad_norm=6.839e-01 skipped=0
+  batch=19000/30000 step=769000 loss=0.14482 grad_norm=8.186e-01 skipped=0
+  batch=20000/30000 step=770000 loss=0.13428 grad_norm=1.379e+00 skipped=0
+  batch=21000/30000 step=771000 loss=0.02038 grad_norm=3.963e-01 skipped=0
+  batch=22000/30000 step=772000 loss=0.01196 grad_norm=9.381e-02 skipped=0
+  batch=23000/30000 step=773000 loss=0.05613 grad_norm=2.010e-01 skipped=0
+  batch=24000/30000 step=774000 loss=0.10467 grad_norm=1.307e+00 skipped=0
+  batch=25000/30000 step=775000 loss=0.03266 grad_norm=1.141e-01 skipped=0
+  batch=26000/30000 step=776000 loss=0.02647 grad_norm=6.349e-01 skipped=0
+  batch=27000/30000 step=777000 loss=0.09709 grad_norm=7.870e-01 skipped=0
+  batch=28000/30000 step=778000 loss=0.07554 grad_norm=5.468e-01 skipped=0
+  batch=29000/30000 step=779000 loss=0.02304 grad_norm=2.290e-01 skipped=0
+  batch=30000/30000 step=780000 loss=0.00234 grad_norm=4.682e-02 skipped=0
+Epoch 26/30 | train_loss=0.0595 val_loss=0.0740 exact_macro_F1=0.6159 exact_micro_F1=0.6559 skipped=0 time=479s | BEST LOSS
+  point_anomaly: precision=0.944 recall=0.725 F1=0.820
+  collective_anomaly: precision=0.740 recall=0.724 F1=0.732
+  contextual_anomaly: precision=0.829 recall=0.097 F1=0.174
+  mean_shift: precision=0.949 recall=0.550 F1=0.697
+  variance_shift: precision=0.932 recall=0.492 F1=0.644
+  trend_shift: precision=0.891 recall=0.486 F1=0.629
+  batch=1000/30000 step=781000 loss=0.08581 grad_norm=1.501e+00 skipped=0
+  batch=2000/30000 step=782000 loss=0.05805 grad_norm=9.069e-01 skipped=0
+  batch=3000/30000 step=783000 loss=0.03088 grad_norm=1.747e-01 skipped=0
+  batch=4000/30000 step=784000 loss=0.01365 grad_norm=1.242e-01 skipped=0
+  batch=5000/30000 step=785000 loss=0.00030 grad_norm=4.736e-03 skipped=0
+  batch=6000/30000 step=786000 loss=0.00008 grad_norm=1.570e-03 skipped=0
+  batch=7000/30000 step=787000 loss=0.10206 grad_norm=4.149e-01 skipped=0
+  batch=8000/30000 step=788000 loss=0.03545 grad_norm=1.250e-01 skipped=0
+  batch=9000/30000 step=789000 loss=0.04553 grad_norm=1.907e-01 skipped=0
+  batch=10000/30000 step=790000 loss=0.04914 grad_norm=6.365e-01 skipped=0
+  batch=11000/30000 step=791000 loss=0.04279 grad_norm=5.369e-01 skipped=0
+  batch=12000/30000 step=792000 loss=0.00053 grad_norm=1.423e-02 skipped=0
+  batch=13000/30000 step=793000 loss=0.02293 grad_norm=2.098e-01 skipped=0
+  batch=14000/30000 step=794000 loss=0.07565 grad_norm=6.069e-01 skipped=0
+  batch=15000/30000 step=795000 loss=0.04408 grad_norm=4.641e-02 skipped=0
+  batch=16000/30000 step=796000 loss=0.09620 grad_norm=1.893e+00 skipped=0
+  batch=17000/30000 step=797000 loss=0.01718 grad_norm=2.950e-01 skipped=0
+  batch=18000/30000 step=798000 loss=0.06877 grad_norm=1.150e+00 skipped=0
+  batch=19000/30000 step=799000 loss=0.03414 grad_norm=3.818e-01 skipped=0
+  batch=20000/30000 step=800000 loss=0.00062 grad_norm=1.197e-02 skipped=0
+  batch=21000/30000 step=801000 loss=0.04451 grad_norm=1.652e-01 skipped=0
+  batch=22000/30000 step=802000 loss=0.00892 grad_norm=1.078e-01 skipped=0
+  batch=23000/30000 step=803000 loss=0.22535 grad_norm=2.362e+00 skipped=0
+  batch=24000/30000 step=804000 loss=0.08510 grad_norm=4.642e-01 skipped=0
+  batch=25000/30000 step=805000 loss=0.02171 grad_norm=2.280e-01 skipped=0
+  batch=26000/30000 step=806000 loss=0.04941 grad_norm=1.244e-01 skipped=0
+  batch=27000/30000 step=807000 loss=0.01849 grad_norm=1.961e-01 skipped=0
+  batch=28000/30000 step=808000 loss=0.29495 grad_norm=1.558e+00 skipped=0
+  batch=29000/30000 step=809000 loss=0.00456 grad_norm=5.804e-02 skipped=0
+  batch=30000/30000 step=810000 loss=0.05815 grad_norm=1.434e+00 skipped=0
+Epoch 27/30 | train_loss=0.0587 val_loss=0.0781 exact_macro_F1=0.6144 exact_micro_F1=0.6549 skipped=0 time=474s
+  point_anomaly: precision=0.963 recall=0.698 F1=0.809
+  collective_anomaly: precision=0.982 recall=0.575 F1=0.725
+  contextual_anomaly: precision=0.770 recall=0.115 F1=0.201
+  mean_shift: precision=0.965 recall=0.493 F1=0.653
+  variance_shift: precision=0.803 recall=0.539 F1=0.645
+  trend_shift: precision=0.867 recall=0.525 F1=0.654
+  batch=1000/30000 step=811000 loss=0.05934 grad_norm=7.512e-01 skipped=0
+  batch=2000/30000 step=812000 loss=0.06340 grad_norm=1.572e-01 skipped=0
+  batch=3000/30000 step=813000 loss=0.02703 grad_norm=1.365e-01 skipped=0
+  batch=4000/30000 step=814000 loss=0.00006 grad_norm=1.102e-03 skipped=0
+  batch=5000/30000 step=815000 loss=0.03032 grad_norm=4.636e-01 skipped=0
+  batch=6000/30000 step=816000 loss=0.00230 grad_norm=4.523e-02 skipped=0
+  batch=7000/30000 step=817000 loss=0.03451 grad_norm=2.086e-01 skipped=0
+  batch=8000/30000 step=818000 loss=0.05412 grad_norm=1.333e-01 skipped=0
+  batch=9000/30000 step=819000 loss=0.04959 grad_norm=5.721e-01 skipped=0
+  batch=10000/30000 step=820000 loss=0.06739 grad_norm=9.385e-01 skipped=0
+  batch=11000/30000 step=821000 loss=0.03961 grad_norm=1.785e-01 skipped=0
+  batch=12000/30000 step=822000 loss=0.01434 grad_norm=3.300e-01 skipped=0
+  batch=13000/30000 step=823000 loss=0.03397 grad_norm=4.085e-01 skipped=0
+  batch=14000/30000 step=824000 loss=0.05064 grad_norm=7.910e-01 skipped=0
+  batch=15000/30000 step=825000 loss=0.09409 grad_norm=1.123e+00 skipped=0
+  batch=16000/30000 step=826000 loss=0.02493 grad_norm=2.289e-01 skipped=0
+  batch=17000/30000 step=827000 loss=0.01325 grad_norm=5.973e-02 skipped=0
+  batch=18000/30000 step=828000 loss=0.08097 grad_norm=2.803e+00 skipped=0
+  batch=19000/30000 step=829000 loss=0.01090 grad_norm=2.764e-01 skipped=0
+  batch=20000/30000 step=830000 loss=0.07290 grad_norm=4.185e+00 skipped=0
+  batch=21000/30000 step=831000 loss=0.05301 grad_norm=3.116e-01 skipped=0
+  batch=22000/30000 step=832000 loss=0.00464 grad_norm=2.698e-01 skipped=0
+  batch=23000/30000 step=833000 loss=0.04016 grad_norm=9.290e-02 skipped=0
+  batch=24000/30000 step=834000 loss=0.05150 grad_norm=5.870e-01 skipped=0
+  batch=25000/30000 step=835000 loss=0.05537 grad_norm=9.313e-01 skipped=0
+  batch=26000/30000 step=836000 loss=0.00023 grad_norm=4.591e-03 skipped=0
+  batch=27000/30000 step=837000 loss=0.06569 grad_norm=1.289e-01 skipped=0
+  batch=28000/30000 step=838000 loss=0.05584 grad_norm=6.050e-01 skipped=0
+  batch=29000/30000 step=839000 loss=0.00106 grad_norm=2.390e-02 skipped=0
+  batch=30000/30000 step=840000 loss=0.01604 grad_norm=3.156e-01 skipped=0
+Epoch 28/30 | train_loss=0.0582 val_loss=0.0740 exact_macro_F1=0.6466 exact_micro_F1=0.6980 skipped=0 time=476s | BEST POINTWISE F1
+  point_anomaly: precision=0.973 recall=0.696 F1=0.811
+  collective_anomaly: precision=0.963 recall=0.608 F1=0.746
+  contextual_anomaly: precision=0.724 recall=0.143 F1=0.239
+  mean_shift: precision=0.928 recall=0.637 F1=0.756
+  variance_shift: precision=0.909 recall=0.484 F1=0.632
+  trend_shift: precision=0.832 recall=0.598 F1=0.696
+  batch=1000/30000 step=841000 loss=0.03118 grad_norm=9.044e-02 skipped=0
+  batch=2000/30000 step=842000 loss=0.04716 grad_norm=1.660e-01 skipped=0
+  batch=3000/30000 step=843000 loss=0.05767 grad_norm=6.319e-01 skipped=0
+  batch=4000/30000 step=844000 loss=0.06732 grad_norm=4.281e-01 skipped=0
+  batch=5000/30000 step=845000 loss=0.00620 grad_norm=1.052e-01 skipped=0
+  batch=6000/30000 step=846000 loss=0.01800 grad_norm=1.326e-01 skipped=0
+  batch=7000/30000 step=847000 loss=0.03526 grad_norm=3.942e-01 skipped=0
+  batch=8000/30000 step=848000 loss=0.10295 grad_norm=9.107e-01 skipped=0
+  batch=9000/30000 step=849000 loss=0.08475 grad_norm=6.890e-01 skipped=0
+  batch=10000/30000 step=850000 loss=0.02962 grad_norm=1.077e+00 skipped=0
+  batch=11000/30000 step=851000 loss=0.09721 grad_norm=9.137e-01 skipped=0
+  batch=12000/30000 step=852000 loss=0.05620 grad_norm=5.036e-01 skipped=0
+  batch=13000/30000 step=853000 loss=0.00015 grad_norm=3.322e-03 skipped=0
+  batch=14000/30000 step=854000 loss=0.06774 grad_norm=1.139e+00 skipped=0
+  batch=15000/30000 step=855000 loss=0.09795 grad_norm=4.839e-01 skipped=0
+  batch=16000/30000 step=856000 loss=0.03136 grad_norm=4.142e-01 skipped=0
+  batch=17000/30000 step=857000 loss=0.01188 grad_norm=5.220e-02 skipped=0
+  batch=18000/30000 step=858000 loss=0.04474 grad_norm=2.109e-01 skipped=0
+  batch=19000/30000 step=859000 loss=0.06380 grad_norm=4.993e-01 skipped=0
+  batch=20000/30000 step=860000 loss=0.04912 grad_norm=2.047e-01 skipped=0
+  batch=21000/30000 step=861000 loss=0.06086 grad_norm=1.786e-01 skipped=0
+  batch=22000/30000 step=862000 loss=0.48938 grad_norm=2.391e+00 skipped=0
+  batch=23000/30000 step=863000 loss=0.00284 grad_norm=1.482e-01 skipped=0
+  batch=24000/30000 step=864000 loss=0.00707 grad_norm=1.119e-01 skipped=0
+  batch=25000/30000 step=865000 loss=0.02789 grad_norm=7.730e-01 skipped=0
+  batch=26000/30000 step=866000 loss=0.07692 grad_norm=1.292e+00 skipped=0
+  batch=27000/30000 step=867000 loss=0.16978 grad_norm=1.654e+00 skipped=0
+  batch=28000/30000 step=868000 loss=0.03051 grad_norm=8.861e-02 skipped=0
+  batch=29000/30000 step=869000 loss=0.06898 grad_norm=8.129e-01 skipped=0
+  batch=30000/30000 step=870000 loss=0.19371 grad_norm=2.102e+00 skipped=0
+Epoch 29/30 | train_loss=0.0574 val_loss=0.0775 exact_macro_F1=0.6555 exact_micro_F1=0.7151 skipped=0 time=472s | BEST POINTWISE F1
+  point_anomaly: precision=0.962 recall=0.700 F1=0.810
+  collective_anomaly: precision=0.934 recall=0.638 F1=0.758
+  contextual_anomaly: precision=0.787 recall=0.121 F1=0.210
+  mean_shift: precision=0.839 recall=0.721 F1=0.776
+  variance_shift: precision=0.813 recall=0.592 F1=0.685
+  trend_shift: precision=0.836 recall=0.593 F1=0.694
+  batch=1000/30000 step=871000 loss=0.07726 grad_norm=4.913e-01 skipped=0
+  batch=2000/30000 step=872000 loss=0.04621 grad_norm=3.649e-01 skipped=0
+  batch=3000/30000 step=873000 loss=0.01081 grad_norm=1.081e-01 skipped=0
+  batch=4000/30000 step=874000 loss=0.00003 grad_norm=7.593e-04 skipped=0
+  batch=5000/30000 step=875000 loss=0.00499 grad_norm=2.109e-01 skipped=0
+  batch=6000/30000 step=876000 loss=0.01446 grad_norm=4.737e-01 skipped=0
+  batch=7000/30000 step=877000 loss=0.01467 grad_norm=5.811e-02 skipped=0
+  batch=8000/30000 step=878000 loss=0.07473 grad_norm=7.527e-01 skipped=0
+  batch=9000/30000 step=879000 loss=0.01928 grad_norm=2.760e-01 skipped=0
+  batch=10000/30000 step=880000 loss=0.02062 grad_norm=1.260e-01 skipped=0
+  batch=11000/30000 step=881000 loss=0.00466 grad_norm=6.702e-02 skipped=0
+  batch=12000/30000 step=882000 loss=0.02458 grad_norm=1.732e-01 skipped=0
+  batch=13000/30000 step=883000 loss=0.00190 grad_norm=2.199e-02 skipped=0
+  batch=14000/30000 step=884000 loss=0.15625 grad_norm=2.832e+00 skipped=0
+  batch=15000/30000 step=885000 loss=0.07002 grad_norm=5.742e-01 skipped=0
+  batch=16000/30000 step=886000 loss=0.11420 grad_norm=2.225e+00 skipped=0
+  batch=17000/30000 step=887000 loss=0.00095 grad_norm=1.869e-02 skipped=0
+  batch=18000/30000 step=888000 loss=0.05864 grad_norm=5.529e-01 skipped=0
+  batch=19000/30000 step=889000 loss=0.03205 grad_norm=9.180e-02 skipped=0
+  batch=20000/30000 step=890000 loss=0.07043 grad_norm=4.305e-01 skipped=0
+  batch=21000/30000 step=891000 loss=0.00099 grad_norm=2.224e-02 skipped=0
+  batch=22000/30000 step=892000 loss=0.00411 grad_norm=8.806e-02 skipped=0
+  batch=23000/30000 step=893000 loss=0.03863 grad_norm=8.174e-01 skipped=0
+  batch=24000/30000 step=894000 loss=0.00551 grad_norm=2.308e-01 skipped=0
+  batch=25000/30000 step=895000 loss=0.26074 grad_norm=6.360e+00 skipped=0
+  batch=26000/30000 step=896000 loss=0.00068 grad_norm=1.741e-02 skipped=0
+  batch=27000/30000 step=897000 loss=0.00263 grad_norm=7.394e-02 skipped=0
+  batch=28000/30000 step=898000 loss=0.04963 grad_norm=6.411e-01 skipped=0
+  batch=29000/30000 step=899000 loss=0.05587 grad_norm=4.946e-01 skipped=0
+  batch=30000/30000 step=900000 loss=0.02578 grad_norm=1.660e-01 skipped=0
+Epoch 30/30 | train_loss=0.0568 val_loss=0.0808 exact_macro_F1=0.6332 exact_micro_F1=0.6992 skipped=0 time=475s
+  point_anomaly: precision=0.974 recall=0.674 F1=0.797
+  collective_anomaly: precision=0.957 recall=0.582 F1=0.723
+  contextual_anomaly: precision=0.757 recall=0.135 F1=0.228
+  mean_shift: precision=0.965 recall=0.537 F1=0.690
+  variance_shift: precision=0.910 recall=0.480 F1=0.629
+  trend_shift: precision=0.770 recall=0.698 F1=0.732

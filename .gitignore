@@ -62,3 +62,5 @@ Thumbs.db
 .mplconfig/
 
 test_outputs/
+
+betise/model/datasets/

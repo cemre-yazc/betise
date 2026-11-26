@@ -1,0 +1,24 @@
+{
+  "base_components": [
+    "arfima"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 4,
+  "feature_components": [
+    "linear_trend",
+    "trend_shift",
+    "point_anomaly"
+  ],
+  "length_range": [
+    50,
+    100
+  ],
+  "mode": "requested",
+  "requested_num_series": 4,
+  "seed": 10420060,
+  "shard_count": 1,
+  "shard_size": 4,
+  "total_recipes": 3,
+  "total_series": 4,
+  "variants_per_type": 3
+}

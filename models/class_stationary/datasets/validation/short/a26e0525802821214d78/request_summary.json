@@ -1,0 +1,22 @@
+{
+  "base_components": [
+    "ma"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 2,
+  "feature_components": [
+    "variance_shift"
+  ],
+  "length_range": [
+    50,
+    100
+  ],
+  "mode": "requested",
+  "requested_num_series": 4,
+  "seed": 10420037,
+  "shard_count": 1,
+  "shard_size": 4,
+  "total_recipes": 3,
+  "total_series": 4,
+  "variants_per_type": 3
+}

@@ -1,0 +1,13 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 100,
+  "seed": 110008,
+  "base_components": [
+    "single_seasonality"
+  ],
+  "feature_components": [],
+  "length_category": "short",
+  "collective_variants": [],
+  "trend_variants": [],
+  "shard_count": 4
+}

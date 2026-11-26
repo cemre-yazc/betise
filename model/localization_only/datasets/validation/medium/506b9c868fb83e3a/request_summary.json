@@ -1,0 +1,17 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 20,
+  "seed": 230038,
+  "base_components": [
+    "arfima",
+    "garch",
+    "single_seasonality"
+  ],
+  "feature_components": [
+    "linear_trend"
+  ],
+  "length_category": "medium",
+  "collective_variants": [],
+  "trend_variants": [],
+  "shard_count": 1
+}

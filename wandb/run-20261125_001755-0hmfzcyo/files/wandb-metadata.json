@@ -1,0 +1,53 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "CPython 3.12.12",
+  "startedAt": "2026-11-24T21:17:55.075252Z",
+  "args": [
+    "--train-root",
+    "D:\\1001TS-Stationary\\cemre\\betise\\model\\localization_only\\datasets\\train",
+    "--val-root",
+    "D:\\1001TS-Stationary\\cemre\\betise\\model\\localization_only\\datasets\\validation",
+    "--epochs",
+    "30",
+    "--lr",
+    "0.0001",
+    "--name",
+    "localization-balanced-fullseries",
+    "--checkpoint-dir",
+    "D:\\1001TS-Stationary\\cemre\\betise\\model\\localization_only\\checkpoints",
+    "--wandb"
+  ],
+  "program": "-m model.localization_only.train_hybrid",
+  "git": {
+    "remote": "https://github.com/cemre-yazc/betise.git",
+    "commit": "5af5a0efb5578249346bb7a4871cd7d5b095b295"
+  },
+  "email": "cemreyazc.cyc@gmail.com",
+  "root": "D:\\1001TS-Stationary\\cemre\\betise",
+  "host": "project",
+  "executable": "C:\\Users\\project1\\.conda\\envs\\ts-cemre\\python.exe",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA RTX 4000 Ada Generation",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "629145595904",
+      "used": "41914212352"
+    }
+  },
+  "memory": {
+    "total": "33981636608"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "memoryTotal": "21469593600",
+      "cudaCores": 6144,
+      "architecture": "Ada",
+      "uuid": "GPU-db185d5a-984e-b47a-e1fd-7b0dd6ed87f5"
+    }
+  ],
+  "cudaVersion": "12.2",
+  "writerId": "wscx5zrixcmq5tzp3x1lm5v51bknd5ru"
+}

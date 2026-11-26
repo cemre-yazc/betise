@@ -1,0 +1,59 @@
+{
+  "runner_version": "controlled-subtypes-length-scaled-v2",
+  "total_series": 20,
+  "seed": 230082,
+  "base_components": [
+    "single_seasonality"
+  ],
+  "feature_components": [
+    "linear_trend",
+    "trend_shift",
+    "collective_anomaly"
+  ],
+  "length_category": "medium",
+  "collective_variants": [
+    "mixed",
+    "gaussian",
+    "decay",
+    "triangular",
+    "ramp",
+    "rectangular",
+    "gaussian",
+    "ramp",
+    "rectangular",
+    "rectangular",
+    "triangular",
+    "ramp",
+    "triangular",
+    "rectangular",
+    "triangular",
+    "gaussian",
+    "decay",
+    "rectangular",
+    "decay",
+    "rectangular"
+  ],
+  "trend_variants": [
+    "magnitude_change",
+    "direction_change",
+    "direction_change",
+    "direction_and_magnitude_change",
+    "direction_and_magnitude_change",
+    "direction_and_magnitude_change",
+    "mixed",
+    "direction_and_magnitude_change",
+    "direction_change",
+    "direction_change",
+    "direction_change",
+    "direction_change",
+    "magnitude_change",
+    "direction_and_magnitude_change",
+    "direction_and_magnitude_change",
+    "magnitude_change",
+    "direction_change",
+    "magnitude_change",
+    "magnitude_change",
+    "direction_and_magnitude_change"
+  ],
+  "shard_count": 1
+}

@@ -1,0 +1,26 @@
+2026-11-25 00:17:55,087 INFO    MainThread:7112 [wandb_setup.py:_flush():80] Current SDK version is 0.23.0
+2026-11-25 00:17:55,087 INFO    MainThread:7112 [wandb_setup.py:_flush():80] Configure stats pid to 7112
+2026-11-25 00:17:55,087 INFO    MainThread:7112 [wandb_setup.py:_flush():80] Loading settings from C:\Users\project1\.config\wandb\settings
+2026-11-25 00:17:55,089 INFO    MainThread:7112 [wandb_setup.py:_flush():80] Loading settings from D:\1001TS-Stationary\cemre\betise\wandb\settings
+2026-11-25 00:17:55,089 INFO    MainThread:7112 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-11-25 00:17:55,089 INFO    MainThread:7112 [wandb_init.py:setup_run_log_directory():713] Logging user logs to D:\1001TS-Stationary\cemre\betise\wandb\run-20261125_001755-0hmfzcyo\logs\debug.log
+2026-11-25 00:17:55,091 INFO    MainThread:7112 [wandb_init.py:setup_run_log_directory():714] Logging internal logs to D:\1001TS-Stationary\cemre\betise\wandb\run-20261125_001755-0hmfzcyo\logs\debug-internal.log
+2026-11-25 00:17:55,092 INFO    MainThread:7112 [wandb_init.py:init():840] calling init triggers
+2026-11-25 00:17:55,092 INFO    MainThread:7112 [wandb_init.py:init():845] wandb.init called with sweep_config: {}
+config: {'train_root': WindowsPath('D:/1001TS-Stationary/cemre/betise/model/localization_only/datasets/train'), 'val_root': WindowsPath('D:/1001TS-Stationary/cemre/betise/model/localization_only/datasets/validation'), 'epochs': 30, 'lr': 0.0001, 'seed': 42, 'temperature': 0.5, 'threshold': 0.5, 'max_nonfinite_per_epoch': 5, 'log_every': 1000, 'max_train': None, 'max_val': None, 'name': 'localization-balanced-fullseries', 'checkpoint_dir': WindowsPath('D:/1001TS-Stationary/cemre/betise/model/localization_only/checkpoints'), 'resume': None, 'wandb': True, 'project': 'betise-localization', 'detect_anomaly': False, '_wandb': {}}
+2026-11-25 00:17:55,092 INFO    MainThread:7112 [wandb_init.py:init():888] starting backend
+2026-11-25 00:17:57,635 INFO    MainThread:7112 [wandb_init.py:init():891] sending inform_init request
+2026-11-25 00:17:57,738 INFO    MainThread:7112 [wandb_init.py:init():899] backend started and connected
+2026-11-25 00:17:57,798 INFO    MainThread:7112 [wandb_init.py:init():969] updated telemetry
+2026-11-25 00:17:57,851 INFO    MainThread:7112 [wandb_init.py:init():993] communicating run to backend with 90.0 second timeout
+2026-11-25 00:17:58,704 INFO    MainThread:7112 [wandb_init.py:init():1040] starting run threads in backend
+2026-11-25 00:17:58,977 INFO    MainThread:7112 [wandb_run.py:_console_start():2504] atexit reg
+2026-11-25 00:17:58,978 INFO    MainThread:7112 [wandb_run.py:_redirect():2352] redirect: wrap_raw
+2026-11-25 00:17:58,978 INFO    MainThread:7112 [wandb_run.py:_redirect():2421] Wrapping output streams.
+2026-11-25 00:17:58,978 INFO    MainThread:7112 [wandb_run.py:_redirect():2444] Redirects installed.
+2026-11-25 00:17:58,988 INFO    MainThread:7112 [wandb_init.py:init():1080] run started, returning control to user process
+2026-11-25 04:15:05,810 INFO    MainThread:7112 [wandb_run.py:_finish():2270] finishing run cemreyazc-cyc/betise-localization/0hmfzcyo
+2026-11-25 04:15:05,811 INFO    MainThread:7112 [wandb_run.py:_atexit_cleanup():2469] got exitcode: 0
+2026-11-25 04:15:05,813 INFO    MainThread:7112 [wandb_run.py:_restore():2451] restore
+2026-11-25 04:15:05,813 INFO    MainThread:7112 [wandb_run.py:_restore():2457] restore done
+2026-11-25 04:15:07,231 INFO    MainThread:7112 [wandb_run.py:_footer_sync_info():3853] logging synced files

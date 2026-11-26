@@ -1,0 +1,20 @@
+{
+  "base_components": [
+    "ar"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 1,
+  "feature_components": [],
+  "length_range": [
+    200,
+    500
+  ],
+  "mode": "requested",
+  "requested_num_series": 40,
+  "seed": 11420001,
+  "shard_count": 1,
+  "shard_size": 40,
+  "total_recipes": 1,
+  "total_series": 40,
+  "variants_per_type": 3
+}

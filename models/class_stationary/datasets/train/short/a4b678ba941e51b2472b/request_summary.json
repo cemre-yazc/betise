@@ -1,0 +1,20 @@
+{
+  "base_components": [
+    "sarima"
+  ],
+  "categorical_mode": "sampled",
+  "combination_size": 1,
+  "feature_components": [],
+  "length_range": [
+    50,
+    100
+  ],
+  "mode": "requested",
+  "requested_num_series": 10,
+  "seed": 420016,
+  "shard_count": 1,
+  "shard_size": 10,
+  "total_recipes": 1,
+  "total_series": 10,
+  "variants_per_type": 3
+}
