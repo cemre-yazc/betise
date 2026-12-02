@@ -1984,22 +1984,28 @@ class TimeSeriesGenerator:
         anomaly_strength=1,
         max_attempts=10,
         is_loc=True,
-        scale_factor=1
+        scale_factor=1,
+        min_seasonal_visibility=0.40,
+        min_anomaly_visibility=0.80,
     ):
         series_original = df["data"].copy()
         n = len(series_original)
 
-        # --------------------------------------------------
-        # Reconstruct an existing seasonal context
-        # --------------------------------------------------
-        period, seasonal_context = (
-            self._get_fourier_context(
-                seasonal_info=seasonal_info,
-                n=n
-            )
-        )
+        # A minimum visibility constraint is meaningful only for an
+        # actual phase inversion, not an arbitrary amplitude spike.
+        if not np.isfinite(anomaly_strength) or anomaly_strength <= 0:
+            raise ValueError("anomaly_strength must be positive and finite")
+        if min_seasonal_visibility < 0 or not np.isfinite(min_seasonal_visibility):
+            raise ValueError("min_seasonal_visibility must be finite and nonnegative")
+        if min_anomaly_visibility < 0 or not np.isfinite(min_anomaly_visibility):
+            raise ValueError("min_anomaly_visibility must be finite and nonnegative")
 
         for attempt in range(max_attempts):
+            # Multiple seasonality: retry another period when necessary.
+            # Single seasonality: the same period is used.
+            period, seasonal_context = self._get_fourier_context(
+                seasonal_info=seasonal_info, n=n
+            )
             min_distance = max(
                 1,
                 int((0.05 - attempt * 0.003) * n)
@@ -2012,6 +2018,7 @@ class TimeSeriesGenerator:
 
             # These store the actual anomaly intervals.
             anomaly_intervals = []
+            visibility_by_center = {}
 
             # --------------------------------------------------
             # Find contextual points from the actual
@@ -2089,10 +2096,79 @@ class TimeSeriesGenerator:
                 if i in candidate_range
             ])
 
+            # --------------------------------------------------
+            # Require visible seasonal context AND a meaningful
+            # local inversion relative to other signal components.
+            # No seasonal scaling or anomaly amplitude is changed.
+            # --------------------------------------------------
+            observed = series_original.to_numpy(dtype=float)
+            background = observed - seasonal_context
+            eligible = []
+            for center in candidate_indices:
+                center = int(center)
+                anomaly_length = min(max(int(period * 0.5), 10), int(0.2 * n))
+                start = max(0, center - anomaly_length // 2)
+                end = min(n, start + anomaly_length)
+                if end <= start:
+                    continue
+
+                radius = max(2 * period, 2 * anomaly_length, 20)
+                lo = max(0, center - radius)
+                hi = min(n, center + radius)
+
+                # Remove linear drift from the non-target background,
+                # retaining noise and competing seasonal components.
+                local_bg = background[lo:hi]
+                t_local = np.arange(len(local_bg), dtype=float)
+                t_centered = t_local - t_local.mean()
+                denom = float(np.dot(t_centered, t_centered))
+                slope = (float(np.dot(t_centered, local_bg - local_bg.mean()))
+                         / denom) if denom > 0 else 0.0
+                nuisance = local_bg - (local_bg.mean() + slope * t_centered)
+                nuisance_sd = max(float(np.std(nuisance)), 1e-8)
+
+                seasonal_visibility = (
+                    float(np.std(seasonal_context[lo:hi])) / nuisance_sd
+                )
+                inversion = 2.0 * anomaly_strength * seasonal_context[start:end]
+                anomaly_visibility = (
+                    float(np.sqrt(np.mean(inversion ** 2))) / nuisance_sd
+                )
+
+                # Record visibility for every candidate.
+                visibility_by_center[center] = (
+                    seasonal_visibility,
+                    anomaly_visibility,
+                )
+
+                # Prefer candidates satisfying both thresholds.
+                if (
+                    seasonal_visibility >= min_seasonal_visibility
+                    and anomaly_visibility >= min_anomaly_visibility
+                ):
+                    eligible.append(center)
+
+                # If too few candidates pass, use the strongest available
+                # candidates instead of failing generation.
+                use_fallback = len(eligible) < num_anomalies
+
+                if use_fallback:
+                    candidate_indices = np.asarray(
+                        sorted(
+                            visibility_by_center,
+                            key=lambda c: visibility_by_center[c][1],
+                            reverse=True,
+                        ),
+                        dtype=int,
+                    )
+                else:
+                    candidate_indices = np.asarray(eligible, dtype=int)
+
+
             if len(candidate_indices) == 0:
                 print(
                     f"[Attempt {attempt + 1}] "
-                    f"No candidates found for "
+                    f"No candidates passed contextual visibility for "
                     f"n={n}, period={period}"
                 )
                 continue
@@ -2101,7 +2177,9 @@ class TimeSeriesGenerator:
             # Select anomaly centers with spacing
             # --------------------------------------------------
             candidates = candidate_indices.copy()
-            np.random.shuffle(candidates)
+
+            if not use_fallback:
+                np.random.shuffle(candidates)
 
             for center in candidates:
                 if all(
@@ -2137,7 +2215,8 @@ class TimeSeriesGenerator:
                     ):
                         break
 
-            if len(selected_starts) == 0:
+            # Do not silently generate fewer anomalies than requested.
+            if len(selected_starts) < num_anomalies:
                 continue
 
             # --------------------------------------------------
@@ -2189,7 +2268,12 @@ class TimeSeriesGenerator:
                 f"failed for n={n}"
             )
 
-            return df, None
+            raise ValueError(
+            f"Contextual anomaly generation failed: "
+            f"no candidate satisfied visibility thresholds "
+            f"after {max_attempts} attempts. "
+            f"n={n}, period={period}"
+            )
 
         # --------------------------------------------------
         # Sort anomaly intervals
@@ -2240,7 +2324,17 @@ class TimeSeriesGenerator:
             "periods": [period],
             "period_meanings": {
                 period: period_meaning
-            }
+            },
+            "seasonal_visibility_ratios": [
+                float(visibility_by_center[c][0]) for c in sorted(selected_starts)
+            ],
+            "anomaly_visibility_ratios": [
+                float(visibility_by_center[c][1]) for c in sorted(selected_starts)
+            ],
+            "visibility_thresholds": {
+                "seasonal": float(min_seasonal_visibility),
+                "anomaly": float(min_anomaly_visibility),
+            },
         }
 
         df.loc[:, "data"] = series
